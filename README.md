@@ -223,6 +223,43 @@ To re-check after content changes:
 LANG=en_US.UTF-8 bundle exec jekyll build && python3 -c "import re,json,glob,sys; bad=[f for f in glob.glob('_site/**/*.html',recursive=True) for j in re.findall(r'<script type=\"application/ld\+json\">(.*?)</script>',open(f,encoding='utf-8').read(),re.S) if not json.loads(j)]; print('JSON-LD OK')"
 ```
 
+### Off-page checklist
+
+Everything above is done in this repo. These are the parts that are not, kept here so they do not
+get lost. Staying on `antismart.github.io` is a deliberate choice; `url` and `baseurl` are already
+set for it, so no code change is needed unless that changes.
+
+**Backlinks from properties you control.** The site's structured data asserts GitHub, LinkedIn and
+X as `sameAs`. That is a one-way claim until those profiles link back — the pair is what lets a
+search engine treat them as one person. As of the last check none of these pointed here:
+
+- [ ] GitHub profile → website field (it is empty; this is the quickest and one of the strongest)
+- [ ] LinkedIn profile → website / featured link
+- [ ] X profile → website field
+- [ ] techcurrent.tech → author or about-page link (the most valuable of the five: a real content
+      domain with topical overlap)
+- [ ] microcrop.app, peoplemarkets.xyz and the Nimba site → team or about links
+
+**Search engines.**
+
+- [ ] Verify the property in [Google Search Console](https://search.google.com/search-console) and
+      submit `https://antismart.github.io/sitemap.xml`
+- [ ] Same in [Bing Webmaster Tools](https://www.bing.com/webmasters)
+- [ ] If you verify by meta tag, put the token in `google_site_verification` / `bing_site_verification`
+      in `_config.yml` and flip `enable_google_verification` / `enable_bing_verification` to `true`
+
+A new site normally takes a few weeks to index. Nothing here is instant.
+
+**Social previews.** Paste a page URL into the [X Card Validator](https://cards-dev.twitter.com/validator)
+and the [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/). Both need you signed
+in, and both pre-warm the cache so a first share renders correctly.
+
+**Analytics** is off. `_config.yml` supports Google, Cronitor, Pirsch, Openpanel, Cloudflare and
+Simple Analytics; add an ID to switch one on.
+
+**Publishing** is the long-term lever. The posts in `_posts/` are outlines; a finished piece on a
+searchable topic does more for discovery than any of the above.
+
 Two things worth knowing. `site.description` must stay a **single-line** value in `_config.yml`: a
 folded `>` block keeps a trailing newline, and that used to land inside the JSON-LD string and
 invalidate it. And keep descriptions under ~160 characters so search results show them whole.
