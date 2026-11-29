@@ -76,9 +76,7 @@ of technologies. The milestones these ventures have reached are on the
 </ul>
 {% endif %}
 
-<div class="rule-heading"><h2>Adding a project</h2></div>
-
-New work goes in `_projects/` as a single Markdown file &mdash; see `_projects/keyring.md` for the
-full set of front-matter fields. Setting `category` to one of the headings above files it into that
-group, `kind` marks it as a venture or a technical project, `site` and `repo` add the links on the
-card, and `featured: true` also surfaces it on the home page.
+{% comment %}
+How to add a project is maintainer documentation, so it lives in CONTENT.md
+("Add a project"), not on the page a visitor reads.
+{% endcomment %}
