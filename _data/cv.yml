@@ -1,0 +1,246 @@
+# CV data in RenderCV format (https://rendercv.com/).
+# Rendered on /cv/ by the al_folio_cv plugin, and turned into a PDF by
+# .github/workflows/render-cv.yml whenever this file changes on the default branch.
+#
+# ---------------------------------------------------------------------------
+# PLACEHOLDERS TO FILL IN (marked TODO below):
+#   * every start_date / end_date  — these are blank on purpose rather than guessed
+#     (employment dates are on LinkedIn; they could not be read automatically)
+# RenderCV wants ISO-ish dates ("2024-01" or "2024"). An entry with blank dates
+# still renders on the web page; fill them in before relying on the PDF.
+# ---------------------------------------------------------------------------
+
+cv:
+  name: Moses Timbwa
+  label: Software Engineer, Founder & Co-founder
+  email: timbwamoses83@gmail.com
+  location: Nairobi, Kenya
+  website: https://antismart.github.io
+  summary: >
+    Software engineer and founder based in Nairobi, Kenya, working across climate technology,
+    environmental data infrastructure, markets and decentralized systems. Co-founder of MicroCrop
+    (climate risk and parametric agricultural insurance; Founders Forge Cohort 1, Founder School,
+    and the BimaLab Insurtech Accelerator 2026-2027 cohort) and People Markets (social-data market simulation, in
+    beta), and founder of Nimba (weather and environmental data infrastructure). Professional
+    experience spans web and mobile engineering and open source contribution, alongside a security
+    project exploring policy-based authorization and verifiable signing. Comfortable taking an idea
+    from problem definition through architecture to a working product, and equally comfortable
+    saying which parts are not built yet.
+
+  social_networks:
+    - network: GitHub
+      username: Antismart
+    - network: LinkedIn
+      username: moses-timbwa-115286241
+    - network: X
+      username: antismart_
+
+  sections:
+    Education:
+      - institution: The Nairobi National Polytechnic (TNNP)
+        location: Nairobi, Kenya
+        area: Information and Communication Technology
+        studyType: Diploma
+        start_date: "" # TODO: the year you first enrolled
+        end_date: 2026-09
+        highlights:
+          - Graduated September 2026.
+          - Formerly Nairobi Technical Training Institute (NTTI), elevated and rebranded to The Nairobi National Polytechnic.
+
+      - institution: Power Learn Project (PLP)
+        location: Remote
+        area: Software Development
+        studyType: Programme
+        start_date: "" # TODO
+        end_date: "" # TODO
+
+      # Listed as study undertaken, not as a credential, because the programme was not
+      # finished. "Not completed" is stated once, in studyType, so there is no ambiguity
+      # and no second line contradicting it. Delete this entry to leave it off entirely.
+      - institution: ALX
+        location: Remote
+        area: Software Engineering
+        studyType: Programme (not completed)
+        start_date: "" # TODO
+        end_date: "" # TODO
+
+    Experience:
+      # Founding roles first. These are companies, not side projects, so they live in
+      # Experience rather than under Projects.
+      - company: MicroCrop
+        position: Co-founder
+        location: Nairobi, Kenya
+        start_date: "" # TODO
+        end_date: "" # TODO
+        summary: >
+          Venture exploring technology-enabled climate-risk solutions and parametric agricultural
+          insurance for smallholder farmers. Pre-commercial; in development. Co-founded with
+          Mary Wangui. microcrop.app
+        highlights:
+          - Problem definition, product direction and technical architecture.
+          - Built at PL_Genesis: Modular Worlds (Protocol Labs, 2025) — 1st Place, Fresh Code; 2nd Place, WeatherXM track.
+          - Founders Forge Cohort 1, an accelerator by Protocol Labs.
+          - Founder School, a ten-week equity-free programme for early-stage founders.
+          - Selected into the BimaLab Insurtech Accelerator 2026–2027 cohort, powered by ZEP-RE.
+
+      - company: Nimba
+        position: Founder
+        location: Nairobi, Kenya
+        start_date: "" # TODO
+        end_date: "" # TODO
+        summary: >
+          Venture building weather stations and the environmental data infrastructure behind them.
+          Engineering-prototype stage; first planned product Nimba One, based on the MC-WS01
+          engineering model. nimba-puce.vercel.app
+        highlights:
+          - Product architecture, engineering direction and the software side of the stack.
+          - Temperature, humidity, rainfall, wind, and modular soil monitoring.
+
+      - company: People Markets
+        position: Co-founder
+        location: Nairobi, Kenya
+        start_date: "" # TODO
+        end_date: "" # TODO
+        summary: >
+          Venture representing public figures, trends and real-world developments as data-driven
+          markets. In beta, running on practice credits. peoplemarkets.xyz
+        highlights:
+          - Product direction, frontend, backend services and data integration.
+          - Iterating on market mechanics and product surface with beta user feedback.
+
+      - company: Tublian
+        position: Open Source Developer Intern
+        location: Remote
+        url: https://www.tublian.com/
+        start_date: "" # TODO
+        end_date: "" # TODO
+        highlights:
+          - Contributed to open source projects through Tublian's internship programme.
+          - Worked inside established codebases alongside maintainers, from scoping a change to seeing it through review.
+
+      - company: Pesapal
+        position: Software Developer Intern
+        location: Nairobi, Kenya
+        url: https://www.pesapal.com/
+        start_date: "" # TODO
+        end_date: "" # TODO
+        highlights:
+          - Software development within a payments company, where correctness and edge-case handling are the baseline.
+
+      - company: Oasis Infobyte
+        position: Android Developer Intern
+        location: Remote
+        start_date: "" # TODO
+        end_date: "" # TODO
+        highlights:
+          - Built Android applications across UI, application state and device APIs.
+
+      - company: NeoEng Limited
+        position: Digital Marketing Intern
+        location: Kenya
+        start_date: "" # TODO
+        end_date: "" # TODO
+        highlights:
+          - Worked on the demand side of a product — early exposure to how a product reaches its users.
+
+    Volunteer:
+      - company: Base East Africa
+        position: Community Building & Ecosystem Contributions
+        location: East Africa
+        start_date: "" # TODO
+        end_date: "" # TODO
+        highlights:
+          - Community building and ecosystem activity for Base in East Africa.
+
+      - company: Google Developer Student Clubs, NTTI (now The Nairobi National Polytechnic)
+        position: Technical Lead
+        location: Kenya
+        start_date: "" # TODO
+        end_date: "" # TODO
+        highlights:
+          - Led the chapter's technical programme — sessions, workshops, and helping students reach a first working project.
+
+      - company: Moringa School
+        position: Campus Ambassador
+        location: Kenya
+        url: https://moringaschool.com/
+        start_date: "" # TODO
+        end_date: "" # TODO
+        highlights:
+          - Represented Moringa School on campus and connected students with routes into software development.
+
+    Projects:
+      - name: Keyring — policy-based authorization & verifiable signing
+        summary: >
+          Technical project exploring programmable authorization and verifiable signing.
+          github.com/Antismart/keyring
+        highlights:
+          - NEAR smart-contract policy engine with access control (the "Gate C" architecture).
+          - MPC signing of domain-separated commitments against NEAR testnet, with independent verification.
+          - Typed SDK and an MCP interface for the signing workflow.
+
+    Awards:
+      - title: "PL_Genesis: Modular Worlds Hackathon — 1st Place (Fresh Code), 2nd Place (WeatherXM track)"
+        date: 2025
+        awarder: Protocol Labs
+        url: https://www.plgenesis.com/modular-worlds
+        summary: >
+          Team placements with MicroCrop at Protocol Labs' global Summer 2025 hackathon on
+          foundational internet infrastructure, decentralized systems and emerging technologies.
+          MicroCrop was built at this hackathon and went on to become the venture.
+
+      - title: Founders Forge — Cohort 1
+        awarder: An accelerator by Protocol Labs
+        url: https://www.founders-forge.xyz/
+        summary: >
+          MicroCrop participated in the first Founders Forge cohort. The programme's site lists
+          MicroCrop among the Cohort 1 teams and identifies Moses Timbwa and Mary Wangui as its
+          co-founders.
+
+      - title: Founder School
+        awarder: Equity-free accelerator for early-stage founders
+        url: https://founderschool.build/
+        summary: >
+          MicroCrop went through Founder School, a ten-week, cohort-based, virtual and equity-free
+          programme covering value proposition and market validation, MVP construction, fundraising,
+          go-to-market, early growth and founder agreements.
+
+      - title: BimaLab Insurtech Accelerator 2026–2027
+        awarder: Powered by ZEP-RE (PTA Reinsurance Company)
+        summary: >
+          MicroCrop selected for the 2026–2027 cohort.
+
+    Skills:
+      - name: Languages
+        keywords: "JavaScript, TypeScript, Python, Kotlin, Java, Solidity, Rust, C/C++"
+      - name: Frontend
+        keywords: "React, Next.js, Tailwind CSS, HTML, CSS"
+      - name: Backend
+        keywords: "Node.js, Express, MongoDB, PostgreSQL, Prisma, REST APIs"
+      - name: Mobile
+        keywords: "Android, Kotlin, Jetpack Compose, Flutter"
+      - name: Blockchain & Web3
+        keywords: "Solidity, Hardhat, Foundry, StarkNet, Cairo, Chainlink, IPFS, smart contracts"
+      - name: Engineering & infrastructure
+        keywords: "Git, GitHub, Linux, Docker, Vercel, cloud infrastructure"
+
+    Selected Achievements:
+      - bullet: >
+          MicroCrop won 1st Place (Fresh Code) and 2nd Place (WeatherXM track) with my team at
+          PL_Genesis: Modular Worlds, Protocol Labs' global Summer 2025 hackathon.
+      - bullet: >
+          MicroCrop, which I co-founded, took part in Founders Forge Cohort 1 (Protocol Labs) and
+          Founder School, and was selected into the BimaLab Insurtech Accelerator 2026–2027 cohort,
+          powered by ZEP-RE.
+      - bullet: >
+          People Markets shipped to public beta, running on practice credits while the product iterates
+          on user feedback.
+      - bullet: >
+          Keyring implements an end-to-end signing lifecycle against NEAR testnet MPC, with
+          domain-separated commitments that can be verified independently of the signer.
+
+    Languages:
+      - name: English
+        summary: "Fluent"
+      # - name: Swahili
+      #   summary: "" # TODO: add your level here and uncomment

@@ -1,0 +1,208 @@
+# Moses Timbwa — personal website
+
+The source for my personal site: engineering work, the ventures I'm building, writing, and a CV.
+
+Built on [al-folio](https://github.com/alshedivat/al-folio) (v1.x), a Jekyll starter whose runtime
+lives in versioned gems. MIT licensed, same as the upstream project — see [LICENSE](LICENSE).
+
+---
+
+## Quick start
+
+```bash
+bundle install
+```
+
+```bash
+npm ci
+```
+
+```bash
+bundle exec jekyll serve
+```
+
+The dev server runs at <http://localhost:4000/>. `baseurl` is blank in `_config.yml`, so there is no
+path prefix — do **not** pass `--baseurl /al-folio` (that is upstream al-folio's own setting, not
+this site's).
+
+### One environment gotcha
+
+Ruby picks its default text encoding from the shell locale. With no locale set it falls back to
+US-ASCII, and some of the al-folio tooling then raises `invalid byte sequence in US-ASCII` when it
+scans content files. If you hit that, set a UTF-8 locale:
+
+```bash
+export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8
+```
+
+The deploy workflow already pins this, so CI is unaffected.
+
+---
+
+## Where everything lives
+
+| What you want to change                    | File                                                 |
+| ------------------------------------------ | ---------------------------------------------------- |
+| Name, tagline, URL, SEO defaults, features | `_config.yml`                                        |
+| Email, GitHub, LinkedIn, X handles         | `_data/socials.yml`                                  |
+| Home page (hero, "currently", featured)    | `_pages/home.md`                                     |
+| About                                      | `_pages/about.md`                                    |
+| Project index page                         | `_pages/projects.md`                                 |
+| A project                                  | `_projects/<name>.md`                                |
+| Experience timeline                        | `_data/experience.yml`                               |
+| Technical skills                           | `_data/skills.yml`                                   |
+| Achievements and recognition               | `_data/recognition.yml`                              |
+| Venture logos                              | `assets/img/logos/`                                  |
+| Writing index                              | `_pages/blog.md`                                     |
+| A post                                     | `_posts/YYYY-MM-DD-<slug>.md`                        |
+| CV (and the generated PDF)                 | `_data/cv.yml`                                       |
+| Contact                                    | `_pages/contact.md`                                  |
+| Colors, type, components                   | `assets/css/main.scss` (the **BRAND LAYER** section) |
+| Images, diagrams, social preview           | `assets/img/`                                        |
+
+[`CONTENT.md`](CONTENT.md) is the step-by-step guide for day-to-day edits — adding a project, publishing
+a post, updating the CV.
+
+---
+
+## Fill these in
+
+A few values were deliberately left blank rather than guessed. Each one is marked `TODO` in the file:
+
+1. **`_data/experience.yml`** — every `when:` is empty. Fill in real dates and reorder `order:` so the
+   list reads newest-first.
+2. **`_data/cv.yml`** — the commented-out `Education` section and all `start_date` / `end_date` values.
+3. **`_config.yml`** — `url`, if you move to a custom domain.
+4. **`_data/recognition.yml`** — the PL_Genesis entry carries a `todo:` note: add the name of the
+   project your team submitted, the submission link, and the official winner announcement or
+   certificate. Until those exist the page states the placements as team results without naming the
+   submission, which is the accurate version.
+5. **`assets/img/profile.svg`** — a monogram placeholder. Drop in a real photo (`profile.jpg`) and
+   point `profile.image` in `_pages/home.md` at it. If you add raster images, also set
+   `imagemagick.enabled: true` in `_config.yml` and install ImageMagick (`brew install imagemagick`)
+   so responsive WebP variants get generated.
+
+---
+
+## Deploying
+
+### GitHub Pages (what this repo is set up for)
+
+`.github/workflows/deploy.yml` builds on every push to `main`/`master`, purges unused CSS, and pushes
+the result to the `gh-pages` branch.
+
+1. Push this repo to GitHub. The working copy here is a shallow clone of al-folio, and its git
+   remote has been renamed `upstream` so nothing is ever pushed to the template by accident. Add
+   your own repo as `origin` and push to that:
+
+   ```bash
+   git remote add origin https://github.com/<you>/<repo>.git
+   ```
+
+   If you would rather start from a clean history, delete the `.git` directory and `git init` fresh.
+
+2. **Settings → Pages → Source**: _Deploy from a branch_, branch `gh-pages`, folder `/ (root)`.
+3. **Settings → Actions → General → Workflow permissions**: _Read and write permissions_.
+4. Set `url` and `baseurl` in `_config.yml` to match where it lands:
+   - user site, repo named `<user>.github.io` → `url: https://<user>.github.io`, `baseurl: ""`
+   - project site, repo named `website` → `url: https://<user>.github.io`, `baseurl: /website`
+   - custom domain → `url: https://yourdomain.com`, `baseurl: ""`, plus a `CNAME` file at the repo
+     root containing just the domain (it is already in `keep_files`, so the build won't delete it).
+
+### Anywhere else
+
+`bundle exec jekyll build` writes a static site to `_site/`. Serve that directory with any static
+host — Netlify, Vercel, Cloudflare Pages, S3, nginx.
+
+### The CV PDF
+
+`.github/workflows/render-cv.yml` runs [RenderCV](https://rendercv.com/) over `_data/cv.yml` whenever
+it changes on the default branch, and commits the PDF to `assets/rendercv/rendercv_output/`.
+
+RenderCV validates its input, so **it will fail until the `TODO` fields in `_data/cv.yml` are filled
+in** — it rejects empty dates and an empty email. Fill those in first; the `/cv/` web page renders
+fine either way. After the first successful run, set `cv_pdf:` in `_pages/cv.md` to the generated
+path (`/assets/rendercv/rendercv_output/Moses_Timbwa_CV.pdf`) to add a download button to the CV
+page. Until then there is no download link, by design — the page never points at a file that
+doesn't exist.
+
+---
+
+## Checks before you push
+
+```bash
+npx prettier . --write && npm run lint:prettier
+```
+
+```bash
+npm run lint:style-contract && bundle exec jekyll build
+```
+
+```bash
+LANG=en_US.UTF-8 bundle exec al-folio upgrade audit --no-fail
+```
+
+### Upgrading the theme gems
+
+Runtime (layouts, includes, Sass, JS) comes from the `al_*` gems pinned in `Gemfile`. This site keeps
+**two** local overrides of gem files, both recorded in `.al-folio-overrides.yml`:
+
+| File                        | Why                                                                                                |
+| --------------------------- | -------------------------------------------------------------------------------------------------- |
+| `assets/css/main.scss`      | Re-exports the gem's own entry point, then appends the `BRAND LAYER`.                              |
+| `_includes/metadata.liquid` | SEO fixes the gem does not make — see [SEO](#seo). Each divergence is marked `LOCAL:` in the file. |
+
+After bumping a gem version, review both:
+
+```bash
+LANG=en_US.UTF-8 bundle exec al-folio upgrade overrides diff assets/css/main.scss
+```
+
+```bash
+LANG=en_US.UTF-8 bundle exec al-folio upgrade overrides diff _includes/metadata.liquid
+```
+
+Reconcile anything upstream changed, then acknowledge each file:
+
+```bash
+LANG=en_US.UTF-8 bundle exec al-folio upgrade overrides accept _includes/metadata.liquid
+```
+
+`test/style_contract.js` carries one local change for the same reason. Upstream forbids any file
+under `_includes/`, `_layouts/` or `_sass/`, because the starter repo must never own gem territory —
+a rule `AGENTS.md` scopes to upstream's own repo. Here the check instead allows a file under those
+paths **only if it is acknowledged in `.al-folio-overrides.yml`**, so an unreviewed copy of a layout
+still fails the lint. The rest of `test/` is upstream's and still passes. `npm run test:visual` is
+the exception — its snapshots were captured against upstream's demo content, so it will not pass
+here and isn't wired into this repo's CI.
+
+## SEO
+
+Configured and verified: unique titles and meta descriptions on every page, canonical URLs,
+XML sitemap, Atom feed, `robots.txt`, semantic headings (one `h1` per page) and alt text on every
+image.
+
+Social previews use 1200×630 PNGs — `assets/img/og-default.png` site-wide, and a per-project card
+in `assets/img/og/`. **Keep these as PNG or JPEG**: no social scraper renders SVG, so an SVG
+`og_image` silently produces no preview at all. The `.svg` sources sit next to them for re-export.
+
+Structured data is JSON-LD: a `Person` plus `WebSite` on the home page, `BlogPosting` with
+`datePublished`/`dateModified` on posts, and `WebPage` elsewhere. Everything is emitted through
+Liquid's `jsonify`, so no content value can break the document.
+
+To re-check after content changes:
+
+```bash
+LANG=en_US.UTF-8 bundle exec jekyll build && python3 -c "import re,json,glob,sys; bad=[f for f in glob.glob('_site/**/*.html',recursive=True) for j in re.findall(r'<script type=\"application/ld\+json\">(.*?)</script>',open(f,encoding='utf-8').read(),re.S) if not json.loads(j)]; print('JSON-LD OK')"
+```
+
+Two things worth knowing. `site.description` must stay a **single-line** value in `_config.yml`: a
+folded `>` block keeps a trailing newline, and that used to land inside the JSON-LD string and
+invalidate it. And keep descriptions under ~160 characters so search results show them whole.
+
+---
+
+## Credits
+
+- Theme: [al-folio](https://github.com/alshedivat/al-folio) by Maruan Al-Shedivat and contributors (MIT).
+- Typefaces: Newsreader, Inter and JetBrains Mono via Google Fonts.

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Abstract mark for People Markets: public signal series resolving into a market price line">
+  <rect width="800" height="450" fill="#14171A"/>
+  <g stroke="#242A30" stroke-width="1"><path d="M0 112h800M0 224h800M0 336h800"/></g>
+  <g fill="none" stroke="#3C444C" stroke-width="1.5" opacity="0.85">
+    <path d="M60 300c40-18 58 24 96 6s62-46 104-30 74 54 118 30 66-58 112-44"/>
+    <path d="M60 340c44 10 60-30 102-16s58 50 100 36 76-50 118-26 70 18 110-8"/>
+  </g>
+  <path d="M60 268c46-26 62 10 100-14s58-62 104-44 70 44 116 10 68-62 110-44" fill="none" stroke="#5FC2AE" stroke-width="3"/>
+  <g fill="#C8643C">
+    <circle cx="260" cy="210" r="5"/><circle cx="464" cy="240" r="5"/><circle cx="590" cy="186" r="5"/>
+  </g>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8B9199">
+    <text x="60" y="400" letter-spacing="2">PUBLIC SIGNALS</text>
+    <text x="520" y="400" letter-spacing="2" fill="#5FC2AE">MARKET VIEW</text>
+  </g>
+  <text x="60" y="68" font-family="Georgia, serif" font-size="30" fill="#FBFAF8">People Markets</text>
+  <text x="60" y="94" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8B9199" letter-spacing="3">SOCIAL DATA · MARKET SIMULATION · BETA</text>
+</svg>

@@ -1,0 +1,24 @@
+# Technical skills, rendered by _pages/experience.md.
+#
+# These are grouped by area and listed without proficiency scores on purpose: a
+# percentage bar next to a language name communicates nothing a reader can act on.
+# Depth of use varies across this list — the Experience timeline and the project
+# pages are where that context lives.
+
+- group: Programming languages
+  items: [JavaScript, TypeScript, Python, Kotlin, Java, Solidity, Rust, C / C++]
+
+- group: Frontend
+  items: [React, Next.js, Tailwind CSS, HTML, CSS]
+
+- group: Backend
+  items: [Node.js, Express, MongoDB, PostgreSQL, Prisma, REST APIs]
+
+- group: Mobile
+  items: [Android, Kotlin, Jetpack Compose, Flutter]
+
+- group: Blockchain & Web3
+  items: [Solidity, Hardhat, Foundry, StarkNet, Cairo, Chainlink, IPFS, Smart contracts]
+
+- group: Engineering & infrastructure
+  items: [Git, GitHub, Linux, Docker, Vercel, Cloud infrastructure]

@@ -1,0 +1,80 @@
+# Experience timeline, rendered by _pages/experience.md
+#
+# ---------------------------------------------------------------------------
+# DATES ARE INTENTIONALLY BLANK.
+# Every `when:` below is empty because the real dates were not on hand when this
+# site was built, and inventing them would be worse than omitting them. Fill each
+# one in as a plain string, e.g.  when: "Jan 2024 — Jun 2024"  or  when: "2023".
+# An entry with an empty `when:` simply renders without a date line.
+#
+# `order:` controls position in the list (lowest first). Once real dates are in,
+# reorder these numbers so the list reads newest-first.
+# `current: true` marks the dot on the timeline as active.
+# ---------------------------------------------------------------------------
+
+roles:
+  - role: Open Source Developer Intern
+    org: Tublian
+    url: https://www.tublian.com/
+    when: "" # TODO: add dates
+    order: 10
+    summary: >
+      Contributed to open source projects through Tublian's internship programme, working in
+      established codebases alongside maintainers — reading unfamiliar code, scoping changes
+      that fit an existing design, and seeing contributions through review.
+
+  - role: Software Developer Intern
+    org: Pesapal
+    url: https://www.pesapal.com/
+    when: "" # TODO: add dates
+    order: 20
+    summary: >
+      Worked on software within a payments company, where correctness and careful handling of
+      edge cases are the baseline rather than a nice-to-have.
+
+  - role: Android Developer Intern
+    org: Oasis Infobyte
+    url:
+    when: "" # TODO: add dates
+    order: 30
+    summary: >
+      Built Android applications during a structured development internship, working across UI,
+      application state and device APIs.
+
+  - role: Digital Marketing Intern
+    org: NeoEng Limited
+    url:
+    when: "" # TODO: add dates
+    order: 40
+    summary: >
+      Worked on the demand side of a product rather than the build side — useful early exposure
+      to how a thing reaches the people it was made for.
+
+community:
+  - role: Technical Lead
+    org: Google Developer Student Clubs, The Nairobi National Polytechnic (then NTTI)
+    url: https://developers.google.com/community/gdsc
+    when: "" # TODO: add dates
+    order: 10
+    summary: >
+      Led the technical programme for the campus chapter — sessions, workshops and helping other
+      students get from curiosity to a first working project.
+
+  - role: Campus Ambassador
+    org: Moringa School
+    url: https://moringaschool.com/
+    when: "" # TODO: add dates
+    order: 20
+    summary: >
+      Represented Moringa School on campus, connecting students with pathways into software
+      development.
+
+  - role: Community Building &amp; Ecosystem Contributions
+    org: Base East Africa
+    url:
+    when: "" # TODO: add dates
+    current: true
+    order: 30
+    summary: >
+      Contributing to community building and ecosystem activity for Base in East Africa —
+      the organising, explaining and connecting side of a developer ecosystem.

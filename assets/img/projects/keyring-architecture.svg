@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="krTitle krDesc">
+  <title id="krTitle">Keyring signing lifecycle</title>
+  <desc id="krDesc">A caller reaches Keyring through a typed SDK or an MCP interface. A NEAR smart-contract policy engine evaluates the request against policy and access control. An approved request becomes a domain-separated commitment, which is signed by NEAR MPC on testnet. The resulting signature can be verified independently of the signer.</desc>
+  <rect width="1000" height="560" rx="6" fill="#14171A"/>
+  <g font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="13">
+    <!-- callers -->
+    <rect x="40" y="64" width="190" height="56" rx="4" fill="#1B1F24" stroke="#4A525A" stroke-width="1.5"/>
+    <text x="135" y="98" text-anchor="middle" fill="#C5CAD1">Typed SDK</text>
+    <rect x="40" y="140" width="190" height="56" rx="4" fill="#1B1F24" stroke="#4A525A" stroke-width="1.5"/>
+    <text x="135" y="174" text-anchor="middle" fill="#C5CAD1">MCP interface</text>
+    <text x="40" y="44" fill="#6B7280" letter-spacing="2">CALLERS</text>
+
+    <!-- policy engine -->
+    <rect x="330" y="52" width="300" height="156" rx="4" fill="#15211F" stroke="#5FC2AE" stroke-width="2"/>
+    <text x="480" y="84" text-anchor="middle" fill="#5FC2AE" letter-spacing="1">POLICY ENGINE</text>
+    <text x="480" y="106" text-anchor="middle" fill="#7E868F" font-size="11">NEAR smart contract</text>
+    <line x1="352" y1="122" x2="608" y2="122" stroke="#2F4A45" stroke-width="1"/>
+    <text x="480" y="148" text-anchor="middle" fill="#C5CAD1" font-size="12">authorization policy</text>
+    <text x="480" y="176" text-anchor="middle" fill="#C5CAD1" font-size="12">access control</text>
+
+    <!-- decision -->
+    <text x="700" y="44" fill="#6B7280" letter-spacing="2">DECISION</text>
+    <rect x="700" y="52" width="130" height="50" rx="4" fill="#1B1F24" stroke="#5FC2AE" stroke-width="1.5"/>
+    <text x="765" y="83" text-anchor="middle" fill="#5FC2AE">allow</text>
+    <rect x="700" y="118" width="130" height="50" rx="4" fill="#1B1F24" stroke="#5A3A32" stroke-width="1.5"/>
+    <text x="765" y="149" text-anchor="middle" fill="#A4756A">deny</text>
+
+    <!-- commitment -->
+    <rect x="330" y="282" width="300" height="86" rx="4" fill="#1B1F24" stroke="#4A525A" stroke-width="1.5"/>
+    <text x="480" y="314" text-anchor="middle" fill="#C5CAD1">domain-separated</text>
+    <text x="480" y="336" text-anchor="middle" fill="#C5CAD1">commitment</text>
+    <text x="480" y="356" text-anchor="middle" fill="#7E868F" font-size="11">what gets signed, bound to its context</text>
+
+    <!-- mpc -->
+    <rect x="700" y="282" width="260" height="86" rx="4" fill="#211915" stroke="#C8643C" stroke-width="2"/>
+    <text x="830" y="314" text-anchor="middle" fill="#C8643C" letter-spacing="1">MPC SIGNING</text>
+    <text x="830" y="338" text-anchor="middle" fill="#A4756A" font-size="11">NEAR testnet</text>
+    <text x="830" y="356" text-anchor="middle" fill="#7E868F" font-size="11">no single party holds the key</text>
+
+    <!-- verification -->
+    <rect x="330" y="436" width="630" height="78" rx="4" fill="#1B1F24" stroke="#4A525A" stroke-width="1.5"/>
+    <text x="645" y="468" text-anchor="middle" fill="#C5CAD1">independent verification</text>
+    <text x="645" y="492" text-anchor="middle" fill="#7E868F" font-size="11">a third party re-derives the commitment and checks the signature without trusting the signer</text>
+
+    <!-- arrows -->
+    <g stroke="#4A525A" stroke-width="1.5" fill="none">
+      <path d="M230 92h92m-4-4 8 4-8 4"/>
+      <path d="M230 168h92m-4-4 8 4-8 4"/>
+      <path d="M630 80h62m-4-4 8 4-8 4"/>
+      <path d="M630 146h62m-4-4 8 4-8 4"/>
+      <path d="M765 102v26m-4-4 4 8 4-8" stroke="#5FC2AE"/>
+      <path d="M765 168v70H480v36m-4-8 4 8 4-8" stroke="#5FC2AE"/>
+      <path d="M630 325h62m-4-4 8 4-8 4"/>
+      <path d="M830 368v44H645v16m-4-8 4 8 4-8"/>
+    </g>
+    <text x="40" y="500" fill="#6B7280" font-size="11">Architecture as described by the project repository: github.com/Antismart/keyring</text>
+  </g>
+</svg>

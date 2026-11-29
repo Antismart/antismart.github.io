@@ -1,0 +1,1182 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+// =============================================================================
+// LOCAL OVERRIDE of assets/css/main.scss from the al_folio_core gem.
+//
+// Everything above the "BRAND LAYER" banner is the gem's own entry point, kept
+// byte-for-byte so theme updates stay easy to reconcile. Everything below it is
+// this site's visual identity. Nothing else in the theme is overridden.
+//
+// After upgrading al_folio_core, diff this file against the gem copy:
+//   bundle exec al-folio upgrade overrides diff assets/css/main.scss
+//   bundle exec al-folio upgrade overrides accept assets/css/main.scss
+// =============================================================================
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{site.max_width | default: "930px"}}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+// =============================================================================
+// BRAND LAYER — Moses Timbwa (Antismart)
+// -----------------------------------------------------------------------------
+// Design tokens first, then type, then components. Edit the tokens to re-skin
+// the whole site; the rules below only ever read from them.
+// =============================================================================
+
+:root {
+  // --- palette ---------------------------------------------------------------
+  --brand-paper: #fbfaf8;
+  --brand-paper-raised: #ffffff;
+  --brand-ink: #15181c;
+  --brand-ink-soft: #5c636c;
+  --brand-rule: rgba(21, 24, 28, 0.1);
+  --brand-rule-strong: rgba(21, 24, 28, 0.18);
+  --brand-accent: #10705f;
+  --brand-accent-soft: rgba(16, 112, 95, 0.1);
+  --brand-flag: #b0552c;
+
+  // --- type ------------------------------------------------------------------
+  --brand-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --brand-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --brand-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  // --- rhythm ----------------------------------------------------------------
+  --brand-section-gap: 4.5rem;
+
+  // --- bridge the theme's own tokens to the palette --------------------------
+  --global-bg-color: var(--brand-paper);
+  --global-text-color: var(--brand-ink);
+  --global-text-color-light: var(--brand-ink-soft);
+  --global-theme-color: var(--brand-accent);
+  --global-hover-color: var(--brand-accent);
+  --global-divider-color: var(--brand-rule);
+  --global-card-bg-color: var(--brand-paper-raised);
+  --global-highlight-color: var(--brand-flag);
+  --global-code-bg-color: rgba(21, 24, 28, 0.04);
+}
+
+html[data-theme="dark"] {
+  --brand-paper: #101316;
+  --brand-paper-raised: #171b1f;
+  --brand-ink: #e7e4df;
+  --brand-ink-soft: #9aa1a9;
+  --brand-rule: rgba(231, 228, 223, 0.12);
+  --brand-rule-strong: rgba(231, 228, 223, 0.22);
+  --brand-accent: #5fc2ae;
+  --brand-accent-soft: rgba(95, 194, 174, 0.14);
+  --brand-flag: #e09468;
+
+  --global-code-bg-color: rgba(231, 228, 223, 0.06);
+  --global-footer-bg-color: var(--brand-paper);
+  --global-footer-text-color: var(--brand-ink-soft);
+  --global-footer-link-color: var(--brand-ink);
+}
+
+// -----------------------------------------------------------------------------
+// Typography
+// -----------------------------------------------------------------------------
+
+body {
+  font-family: var(--brand-sans);
+  font-weight: 400;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  letter-spacing: -0.003em;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.post-title,
+.card-title {
+  font-family: var(--brand-serif);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.18;
+  color: var(--brand-ink);
+}
+
+h1,
+.post-title {
+  font-size: clamp(2.1rem, 5vw, 2.9rem);
+}
+h2 {
+  font-size: clamp(1.55rem, 3.4vw, 1.9rem);
+  margin-top: 2.75rem;
+  margin-bottom: 0.9rem;
+}
+h3 {
+  font-size: 1.3rem;
+  margin-top: 2rem;
+  margin-bottom: 0.6rem;
+}
+h4 {
+  font-size: 1.08rem;
+  margin-top: 1.5rem;
+}
+
+p {
+  margin-bottom: 1.15rem;
+}
+
+article p,
+article li {
+  max-width: 68ch;
+}
+
+a {
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+  transition:
+    color 0.18s ease,
+    opacity 0.18s ease;
+}
+
+strong,
+b {
+  font-weight: 600;
+}
+
+blockquote {
+  background: transparent;
+  border-left: 2px solid var(--brand-accent);
+  font-family: var(--brand-serif);
+  font-size: 1.14rem;
+  font-style: italic;
+  color: var(--brand-ink-soft);
+  padding: 0.1rem 0 0.1rem 1.25rem;
+  margin: 1.9rem 0;
+}
+
+code,
+pre {
+  font-family: var(--brand-mono);
+  font-size: 0.875em;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--brand-rule);
+  margin: var(--brand-section-gap) 0;
+}
+
+// -----------------------------------------------------------------------------
+// Navigation
+// -----------------------------------------------------------------------------
+
+#navbar {
+  opacity: 1;
+  backdrop-filter: saturate(1.2) blur(10px);
+  background-color: color-mix(in srgb, var(--brand-paper) 88%, transparent);
+  border-bottom: 1px solid var(--brand-rule);
+
+  .navbar-brand {
+    font-family: var(--brand-serif);
+    font-size: 1.12rem;
+    letter-spacing: -0.01em;
+  }
+
+  .nav-link {
+    font-family: var(--brand-sans);
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--brand-ink-soft);
+    padding: 0.4rem 0.7rem;
+
+    &:hover {
+      color: var(--brand-accent);
+    }
+  }
+
+  .nav-item.active > .nav-link {
+    color: var(--brand-ink);
+    font-weight: 600;
+  }
+}
+
+// Eight nav items plus the search affordance get tight between the collapse
+// breakpoint and a comfortable desktop width; shave the padding rather than
+// let the bar wrap onto two lines.
+@media (min-width: 576px) and (max-width: 991.98px) {
+  #navbar .nav-link {
+    font-size: 0.74rem;
+    letter-spacing: 0.05em;
+    padding: 0.4rem 0.45rem;
+  }
+
+  #navbar .navbar-brand {
+    font-size: 1rem;
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Page shell
+// -----------------------------------------------------------------------------
+
+.post > .post-header {
+  padding-top: 1.5rem;
+  margin-bottom: 2rem;
+
+  .post-title {
+    margin-bottom: 0.35rem;
+  }
+
+  .post-description {
+    font-size: 1.02rem;
+    color: var(--brand-ink-soft);
+    max-width: 62ch;
+    margin-bottom: 0;
+  }
+}
+
+footer.sticky-bottom {
+  margin-top: var(--brand-section-gap);
+  border-top: 1px solid var(--brand-rule);
+  font-size: 0.82rem;
+  color: var(--brand-ink-soft);
+
+  .container {
+    text-align: left;
+  }
+
+  a {
+    color: var(--brand-ink-soft);
+    text-decoration: underline;
+
+    &:hover {
+      color: var(--brand-accent);
+    }
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Small shared primitives
+// -----------------------------------------------------------------------------
+
+.eyebrow {
+  display: block;
+  font-family: var(--brand-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brand-ink-soft);
+  margin-bottom: 1.1rem;
+}
+
+.rule-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-top: var(--brand-section-gap);
+  margin-bottom: 1.5rem;
+
+  h2 {
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  &::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--brand-rule);
+  }
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chip {
+  display: inline-block;
+  font-family: var(--brand-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.03em;
+  color: var(--brand-ink-soft);
+  border: 1px solid var(--brand-rule-strong);
+  border-radius: 2px;
+  padding: 0.16rem 0.5rem;
+  white-space: nowrap;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--brand-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand-ink-soft);
+
+  &::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--brand-accent);
+  }
+
+  &.is-flagged::before {
+    background: var(--brand-flag);
+  }
+}
+
+.note-box {
+  border: 1px solid var(--brand-rule-strong);
+  border-left: 2px solid var(--brand-flag);
+  border-radius: 2px;
+  padding: 1rem 1.15rem;
+  margin: 1.75rem 0;
+  font-size: 0.94rem;
+  color: var(--brand-ink-soft);
+  background: var(--brand-accent-soft);
+  background: transparent;
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  strong {
+    color: var(--brand-ink);
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Home / hero
+// -----------------------------------------------------------------------------
+
+.hero {
+  padding-top: 0.5rem;
+
+  .hero-name {
+    font-family: var(--brand-serif);
+    font-size: clamp(2.6rem, 7.5vw, 4.1rem);
+    font-weight: 400;
+    line-height: 1.04;
+    letter-spacing: -0.028em;
+    margin: 0 0 0.6rem;
+  }
+
+  .hero-role {
+    font-family: var(--brand-sans);
+    font-size: clamp(1rem, 2.4vw, 1.15rem);
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    color: var(--brand-accent);
+    margin-bottom: 1.4rem;
+  }
+
+  .hero-statement {
+    font-family: var(--brand-serif);
+    font-size: clamp(1.25rem, 3vw, 1.6rem);
+    font-style: italic;
+    font-weight: 300;
+    line-height: 1.38;
+    color: var(--brand-ink);
+    max-width: 24ch;
+    margin: 0 0 1.5rem;
+  }
+
+  .hero-body {
+    max-width: 58ch;
+    color: var(--brand-ink-soft);
+  }
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 1.9rem 0 1.1rem;
+}
+
+.btn-brand {
+  display: inline-block;
+  font-family: var(--brand-sans);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  padding: 0.6rem 1.15rem;
+  border-radius: 2px;
+  border: 1px solid var(--brand-ink);
+  background: var(--brand-ink);
+  color: var(--brand-paper);
+  text-decoration: none;
+  transition:
+    background 0.18s ease,
+    color 0.18s ease,
+    border-color 0.18s ease;
+
+  &:hover {
+    background: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: #fff;
+    text-decoration: none;
+  }
+
+  &.is-ghost {
+    background: transparent;
+    color: var(--brand-ink);
+    border-color: var(--brand-rule-strong);
+
+    &:hover {
+      border-color: var(--brand-accent);
+      color: var(--brand-accent);
+      background: transparent;
+    }
+  }
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  font-family: var(--brand-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+
+  a {
+    color: var(--brand-ink-soft);
+    text-decoration: none;
+    border-bottom: 1px solid var(--brand-rule-strong);
+    padding-bottom: 2px;
+
+    &:hover {
+      color: var(--brand-accent);
+      border-color: var(--brand-accent);
+      text-decoration: none;
+    }
+  }
+}
+
+.currently {
+  border-top: 1px solid var(--brand-rule);
+  border-bottom: 1px solid var(--brand-rule);
+  padding: 1.25rem 0;
+  margin: 2.75rem 0 0;
+  display: grid;
+  grid-template-columns: minmax(0, 8.5rem) 1fr;
+  gap: 0.4rem 1.5rem;
+  align-items: baseline;
+
+  dt {
+    font-family: var(--brand-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brand-ink-soft);
+    font-weight: 500;
+  }
+
+  dd {
+    margin: 0;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .currently {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+
+    dd {
+      margin-bottom: 0.85rem;
+    }
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Project index
+// -----------------------------------------------------------------------------
+
+.project-group + .project-group {
+  margin-top: var(--brand-section-gap);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--brand-rule);
+  border-radius: 3px;
+  background: var(--brand-paper-raised);
+  overflow: hidden;
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease;
+
+  &:hover {
+    border-color: var(--brand-rule-strong);
+    transform: translateY(-2px);
+  }
+
+  .project-card-media {
+    display: block;
+    border-bottom: 1px solid var(--brand-rule);
+    line-height: 0;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+  }
+
+  .project-card-body {
+    padding: 1.2rem 1.3rem 1.35rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 0.6rem;
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 1.22rem;
+
+    a {
+      color: var(--brand-ink);
+      text-decoration: none;
+
+      &:hover {
+        color: var(--brand-accent);
+      }
+    }
+  }
+
+  .project-card-summary {
+    margin: 0;
+    font-size: 0.93rem;
+    color: var(--brand-ink-soft);
+    flex: 1;
+  }
+
+  .project-card-kind {
+    font-family: var(--brand-mono);
+    font-size: 0.66rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brand-accent);
+    margin: 0;
+  }
+
+  .project-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+    font-family: var(--brand-mono);
+    font-size: 0.7rem;
+    color: var(--brand-ink-soft);
+    letter-spacing: 0.02em;
+  }
+}
+
+// A venture's own logo, shown at the top of its project page. The supplied marks sit
+// on a white background, so they get a light plate in both themes rather than floating
+// on a dark page with a white box around them.
+.brand-plate {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid var(--brand-rule-strong);
+  border-radius: 4px;
+  padding: 0.5rem 0.9rem;
+  margin: 0 0 1.75rem;
+  max-width: 100%;
+
+  // The supplied marks carry a lot of internal whitespace, so they need a generous
+  // box height to read at a sensible optical size.
+  img {
+    display: block;
+    width: auto;
+    height: 132px;
+    max-width: 100%;
+  }
+
+  // Landscape marks need less height for the same optical weight.
+  &.is-wide img {
+    height: 96px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .brand-plate img {
+    height: 104px;
+  }
+
+  .brand-plate.is-wide img {
+    height: 76px;
+  }
+}
+
+.project-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+  margin: 0.1rem 0 0;
+  font-family: var(--brand-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+
+  a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--brand-rule-strong);
+    padding-bottom: 1px;
+
+    &:hover {
+      border-color: var(--brand-accent);
+    }
+  }
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.1rem;
+  font-family: var(--brand-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+// A key/value block used at the top of each project page.
+.fact-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.75rem 0 2.25rem;
+  font-size: 0.93rem;
+
+  th,
+  td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.55rem 0;
+    border-top: 1px solid var(--brand-rule);
+  }
+
+  th {
+    width: 9.5rem;
+    font-family: var(--brand-mono);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--brand-ink-soft);
+    padding-right: 1.25rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .fact-table th {
+    width: 7.5rem;
+  }
+}
+
+.figure-plate {
+  margin: 2rem 0;
+
+  img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--brand-rule);
+    border-radius: 3px;
+    display: block;
+  }
+
+  figcaption {
+    font-size: 0.82rem;
+    color: var(--brand-ink-soft);
+    margin-top: 0.6rem;
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Experience timeline + skills
+// -----------------------------------------------------------------------------
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-left: 1px solid var(--brand-rule);
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 2.1rem 1.75rem;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: -4.5px;
+    top: 0.62rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--brand-paper);
+    border: 1px solid var(--brand-rule-strong);
+  }
+
+  &.is-current::before {
+    background: var(--brand-accent);
+    border-color: var(--brand-accent);
+  }
+
+  h3 {
+    margin: 0 0 0.15rem;
+    font-size: 1.1rem;
+  }
+
+  .timeline-org {
+    font-family: var(--brand-sans);
+    font-size: 0.95rem;
+    color: var(--brand-ink-soft);
+    margin: 0 0 0.4rem;
+  }
+
+  .timeline-when {
+    font-family: var(--brand-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--brand-ink-soft);
+    margin: 0 0 0.5rem;
+  }
+
+  p {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+.skill-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1.75rem 2.25rem;
+  margin: 1.5rem 0 0;
+}
+
+.skill-group {
+  h3 {
+    margin: 0 0 0.6rem;
+    font-size: 0.78rem;
+    font-family: var(--brand-mono);
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--brand-ink-soft);
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--brand-rule);
+  }
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    columns: 2;
+    column-gap: 1.25rem;
+  }
+
+  li {
+    font-size: 0.9rem;
+    padding: 0.14rem 0;
+    break-inside: avoid;
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Profile block on the home page
+// -----------------------------------------------------------------------------
+
+.profile {
+  .more-info {
+    font-family: var(--brand-sans);
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--brand-ink-soft);
+    margin-top: 0.85rem;
+
+    p {
+      display: block;
+      margin: 0;
+    }
+  }
+
+  img {
+    border-radius: 3px;
+  }
+}
+
+// al-folio gives the profile block the full column width below 576px, which pushes
+// the opening paragraph off the first screen and squeezes the text beside it.
+// Drop the float, cap the width, and let the copy run the full measure underneath.
+@media (max-width: 575.98px) {
+  .profile,
+  .profile.float-right,
+  .profile.float-left {
+    float: none;
+    width: auto;
+    max-width: 180px;
+    margin: 0 0 1.75rem;
+  }
+
+  .profile .more-info {
+    font-size: 0.82rem;
+  }
+
+  .hero .hero-statement {
+    max-width: none;
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Writing
+// -----------------------------------------------------------------------------
+
+.header-bar {
+  text-align: left;
+  border-bottom: 1px solid var(--brand-rule);
+  padding-top: 1.5rem;
+  padding-bottom: 1.75rem;
+
+  h1 {
+    color: var(--brand-ink);
+    font-size: clamp(2.1rem, 5vw, 2.9rem);
+    margin-bottom: 0.4rem;
+  }
+
+  h2 {
+    font-family: var(--brand-sans);
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--brand-ink-soft);
+    margin: 0;
+    max-width: 60ch;
+  }
+}
+
+.tag-category-list {
+  text-align: left;
+  padding-top: 0;
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0 0.25rem;
+
+    li,
+    p {
+      padding: 0.75rem 0.25rem;
+    }
+  }
+
+  a {
+    font-family: var(--brand-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+  }
+}
+
+.post-list > li {
+  border-bottom: 1px solid var(--brand-rule);
+  padding-bottom: 1.6rem;
+  margin-bottom: 1.6rem;
+
+  .post-title {
+    font-size: 1.35rem;
+  }
+
+  .post-meta,
+  .post-tags {
+    font-family: var(--brand-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+    color: var(--brand-ink-soft);
+  }
+}
+
+.draft-flag {
+  display: inline-block;
+  font-family: var(--brand-mono);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brand-flag);
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  padding: 0.1rem 0.4rem;
+  vertical-align: 0.22em;
+  margin-left: 0.5rem;
+}
+
+// -----------------------------------------------------------------------------
+// Recognition
+// -----------------------------------------------------------------------------
+
+.recognition-list {
+  list-style: none;
+  margin: 2.25rem 0 0;
+  padding: 0;
+  counter-reset: recognition;
+}
+
+.recognition-item {
+  border-top: 1px solid var(--brand-rule);
+  padding: 1.75rem 0 0.25rem;
+
+  &:last-child {
+    border-bottom: 1px solid var(--brand-rule);
+    padding-bottom: 1.75rem;
+  }
+
+  h2 {
+    margin: 0.35rem 0 0.2rem;
+    font-size: 1.45rem;
+
+    a {
+      color: var(--brand-ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--brand-rule-strong);
+
+      &:hover {
+        color: var(--brand-accent);
+        border-color: var(--brand-accent);
+      }
+    }
+  }
+
+  .recognition-org {
+    margin: 0 0 0.9rem;
+    font-size: 0.95rem;
+    color: var(--brand-ink-soft);
+  }
+
+  .recognition-summary {
+    margin: 0 0 1.25rem;
+    font-size: 0.97rem;
+    max-width: 68ch;
+  }
+}
+
+.recognition-evidence {
+  margin: -0.5rem 0 1.25rem;
+  font-family: var(--brand-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+
+  a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--brand-rule-strong);
+    padding-bottom: 1px;
+
+    &:hover {
+      border-color: var(--brand-accent);
+    }
+  }
+}
+
+.recognition-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  margin: 0;
+  font-family: var(--brand-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brand-ink-soft);
+
+  .recognition-kind {
+    color: var(--brand-accent);
+  }
+
+  span + span::before {
+    content: "/";
+    margin-right: 0.9rem;
+    color: var(--brand-rule-strong);
+  }
+}
+
+.recognition-results {
+  list-style: none;
+  margin: 0 0 1.1rem;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  li {
+    font-family: var(--brand-mono);
+    font-size: 0.74rem;
+    letter-spacing: 0.02em;
+    color: var(--brand-ink);
+    border: 1px solid var(--brand-accent);
+    border-radius: 2px;
+    padding: 0.22rem 0.6rem;
+  }
+}
+
+// A compact strip of credibility markers, used on the home page.
+.honours {
+  list-style: none;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.3rem 0.9rem;
+    font-size: 0.95rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--brand-rule);
+  }
+
+  .honours-when {
+    font-family: var(--brand-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--brand-ink-soft);
+    min-width: 5.5rem;
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Contact
+// -----------------------------------------------------------------------------
+
+.contact-list {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--brand-rule);
+
+  li {
+    border-bottom: 1px solid var(--brand-rule);
+    padding: 0.95rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5rem 1.5rem;
+  }
+
+  .contact-label {
+    font-family: var(--brand-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brand-ink-soft);
+    min-width: 6rem;
+  }
+}
+
+// -----------------------------------------------------------------------------
+// CV page polish (markup comes from the al_folio_cv gem)
+// -----------------------------------------------------------------------------
+
+.cv .card {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--brand-rule);
+  border-radius: 0;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+
+  .card-title {
+    font-size: 0.78rem;
+    font-family: var(--brand-mono);
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--brand-ink-soft);
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Motion: subtle, and off for anyone who asks for less of it.
+// -----------------------------------------------------------------------------
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+// Respect focus visibility for keyboard users.
+a:focus-visible,
+button:focus-visible,
+.btn-brand:focus-visible {
+  outline: 2px solid var(--brand-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}

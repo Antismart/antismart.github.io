@@ -1,0 +1,11 @@
+# Social links and contact handles, rendered by the jekyll-socials plugin.
+# https://github.com/george-gca/jekyll-socials
+#
+# Icons appear in the order defined here. A commented-out or empty key renders nothing,
+# so the site never shows a placeholder or a dead link.
+
+email: timbwamoses83@gmail.com
+github_username: Antismart
+linkedin_username: moses-timbwa-115286241
+x_username: antismart_
+rss_icon: true # comment this line to hide the RSS icon

@@ -1,0 +1,83 @@
+# Achievements and recognition, rendered by _pages/recognition.md.
+#
+# Rules this file follows, and should keep following:
+#   * Hackathon placements stay attached to the project and team that was submitted.
+#   * Accelerator entries describe the venture's participation, not a personal award.
+#   * No prize amounts, judging details, cohort sizes or impact claims unless verified.
+#   * Participation in a programme is never described as funding or commercial success.
+#
+# `order:` sorts the list (lowest first). `when:` is free text and renders only when set.
+
+items:
+  - title: "PL_Genesis: Modular Worlds Hackathon"
+    org: Protocol Labs
+    url: https://www.plgenesis.com/modular-worlds
+    when: "2025"
+    kind: Hackathon
+    venture: MicroCrop
+    order: 10
+    # Team placements, not individual awards.
+    results:
+      - "1st Place &mdash; Fresh Code"
+      - "2nd Place &mdash; WeatherXM track"
+    summary: >
+      PL_Genesis: Modular Worlds was Protocol Labs' global Summer 2025 hackathon, focused on
+      foundational internet infrastructure, decentralized systems and emerging technologies.
+      It brought builders together to prototype across secure and sovereign systems, AI and
+      autonomous infrastructure, and decentralized economies. My team placed in two categories with
+      <strong>MicroCrop</strong>, which went on to become the venture it is now. The hackathon also
+      offered selected teams a pathway to keep developing their work through Founders Forge,
+      Protocol Labs' post-hackathon accelerator.
+    todo: Add the submission link and the official winner announcement or certificate when available.
+
+  - title: Founders Forge &mdash; Cohort 1
+    org: An accelerator by Protocol Labs
+    url: https://www.founders-forge.xyz/
+    when: "Cohort 1"
+    kind: Accelerator
+    venture: MicroCrop
+    order: 20
+    summary: >
+      MicroCrop took part in the first cohort of Founders Forge, which supports early-stage
+      technology startups with hands-on acceleration, mentorship, strategic guidance, ecosystem
+      access, and help with product direction and go-to-market development. The Founders Forge
+      site lists MicroCrop among the Cohort 1 teams and identifies Moses Timbwa and Mary Wangui
+      as its co-founders. This is where the hackathon work became a venture, and where the
+      product, business-model and market questions started getting worked through properly.
+
+  - title: Founder School
+    org: Equity-free accelerator for early-stage founders
+    url: https://founderschool.build/
+    when: "" # TODO: which cohort / batch, e.g. "Cohort FS25-3"
+    kind: Accelerator
+    venture: MicroCrop
+    order: 25
+    summary: >
+      MicroCrop went through Founder School, a ten-week, cohort-based, virtual and equity-free
+      programme for early-stage founders building in AI, crypto and blockchain. Its seven modules
+      run from value proposition, business model and market validation through MVP construction,
+      fundraising, go-to-market and product-market fit, early growth, and founder agreements, with
+      a workbook and personalised feedback at the end of each one, weekly live sessions, and pitch
+      practice for the teams performing best in the cohort.
+    # The canonical form of the lnkd.in short link Moses supplied, with LinkedIn's tracking
+    # parameters (including an `rcm` member token) stripped. Viewers may need to be signed in
+    # to LinkedIn to see it.
+    evidence_label: Announcement post
+    evidence_url: https://www.linkedin.com/feed/update/urn:li:activity:7417507818607583232/
+    # Note: unlike Founders Forge, MicroCrop does not appear on Founder School's public startups
+    # page (founderschool.build/portfolio), which lists batches 2025-1 to 2025-3. Nothing here
+    # claims otherwise.
+    todo: Add the cohort/batch name.
+
+  - title: BimaLab Insurtech Accelerator 2026&ndash;2027
+    org: Powered by ZEP-RE (PTA Reinsurance Company)
+    url:
+    when: "2026&ndash;2027 cohort"
+    kind: Accelerator
+    venture: MicroCrop
+    order: 30
+    summary: >
+      MicroCrop was selected for the BimaLab Insurtech Accelerator 2026&ndash;2027 cohort.
+      MicroCrop is exploring technology-enabled climate-risk solutions and parametric
+      agricultural insurance, and the programme places that work inside the insurtech ecosystem
+      alongside people who price risk professionally.

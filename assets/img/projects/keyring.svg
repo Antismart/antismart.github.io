@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Abstract mark for Keyring: a request passing a policy gate into a signing step and a verification step">
+  <rect width="800" height="450" fill="#14171A"/>
+  <g stroke="#242A30" stroke-width="1"><path d="M0 112h800M0 224h800M0 336h800"/></g>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1">
+    <rect x="52" y="196" width="128" height="58" rx="4" fill="none" stroke="#4A525A" stroke-width="1.5"/>
+    <text x="116" y="230" text-anchor="middle" fill="#C5CAD1">REQUEST</text>
+    <rect x="236" y="196" width="140" height="58" rx="4" fill="none" stroke="#5FC2AE" stroke-width="2"/>
+    <text x="306" y="223" text-anchor="middle" fill="#5FC2AE">POLICY</text>
+    <text x="306" y="241" text-anchor="middle" fill="#5FC2AE">GATE</text>
+    <rect x="432" y="196" width="140" height="58" rx="4" fill="none" stroke="#C8643C" stroke-width="2"/>
+    <text x="502" y="223" text-anchor="middle" fill="#C8643C">MPC</text>
+    <text x="502" y="241" text-anchor="middle" fill="#C8643C">SIGN</text>
+    <rect x="628" y="196" width="128" height="58" rx="4" fill="none" stroke="#4A525A" stroke-width="1.5"/>
+    <text x="692" y="223" text-anchor="middle" fill="#C5CAD1">VERIFY</text>
+    <text x="692" y="241" text-anchor="middle" fill="#C5CAD1">(INDEP.)</text>
+  </g>
+  <g stroke="#4A525A" stroke-width="1.5" fill="none">
+    <path d="M180 225h50m-2-4 6 4-6 4"/>
+    <path d="M376 225h50m-2-4 6 4-6 4"/>
+    <path d="M572 225h50m-2-4 6 4-6 4"/>
+  </g>
+  <text x="306" y="300" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#6B7280">NEAR CONTRACT</text>
+  <text x="502" y="300" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#6B7280">DOMAIN-SEPARATED</text>
+  <text x="502" y="316" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#6B7280">COMMITMENT</text>
+  <text x="60" y="68" font-family="Georgia, serif" font-size="30" fill="#FBFAF8">Keyring</text>
+  <text x="60" y="94" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8B9199" letter-spacing="3">POLICY-BASED AUTHORIZATION · VERIFIABLE SIGNING</text>
+</svg>
