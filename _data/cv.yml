@@ -20,8 +20,9 @@ cv:
     Software engineer and founder based in Nairobi, Kenya, working across climate technology,
     environmental data infrastructure, markets and decentralized systems. Co-founder of MicroCrop
     (climate risk and parametric agricultural insurance; Founders Forge Cohort 1, Founder School,
-    and the BimaLab Insurtech Accelerator 2026-2027 cohort) and People Markets (social-data market simulation, in
-    beta), and founder of Nimba (weather and environmental data infrastructure). Professional
+    and the BimaLab Insurtech Accelerator 2026-2027 cohort), People Markets (social-data market
+    simulation, in beta) and TechCurrent (a live technology news publication), and founder of Nimba
+    (weather and environmental data infrastructure). Professional
     experience spans web and mobile engineering and open source contribution, alongside a security
     project exploring policy-based authorization and verifiable signing. Comfortable taking an idea
     from problem definition through architecture to a working product, and equally comfortable
@@ -108,6 +109,20 @@ cv:
         highlights:
           - Product direction, frontend, backend services and data integration.
           - Iterating on market mechanics and product surface with beta user feedback.
+
+      - company: TechCurrent
+        position: Co-founder
+        location: Nairobi, Kenya
+        url: https://www.techcurrent.tech
+        start_date: "" # TODO
+        end_date: "" # TODO
+        summary: >
+          Technology news publication reporting across six desks — AI, hardware, software, business
+          and policy, startups and African tech, and crypto. Live and advertiser-supported.
+          Co-founded with Kelly Kabui. techcurrent.tech
+        highlights:
+          - Platform, performance and distribution — the engineering a newsroom publishes on.
+          - Editorial standard: no story runs before a human editor can defend every claim in it.
 
       - company: Tublian
         position: Open Source Developer Intern

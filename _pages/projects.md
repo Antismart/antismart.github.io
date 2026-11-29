@@ -9,6 +9,7 @@ display_categories:
   - "Climate & environment"
   - "Markets & financial technology"
   - "Security & decentralized systems"
+  - "Media & publishing"
 ---
 
 Most of my work sits in four places: three ventures I founded or co-founded, and one technical

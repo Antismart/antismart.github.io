@@ -44,7 +44,8 @@ social: false
   <div class="hero-body" markdown="1">
 I'm a software engineer and founder based in Nairobi, Kenya. I co-founded
 <a href="{{ '/projects/microcrop/' | relative_url }}">MicroCrop</a> and
-<a href="{{ '/projects/people-markets/' | relative_url }}">People Markets</a>, and founded
+<a href="{{ '/projects/people-markets/' | relative_url }}">People Markets</a> and
+<a href="{{ '/projects/techcurrent/' | relative_url }}">TechCurrent</a>, and founded
 <a href="{{ '/projects/nimba/' | relative_url }}">Nimba</a>. My work sits at
 the intersection of software engineering, entrepreneurship, and emerging technology. I enjoy taking
 ideas from early exploration to working products, experimenting with new technologies, and building
@@ -84,6 +85,12 @@ solutions to meaningful problems.
       <a href="{{ '/projects/people-markets/' | relative_url }}">People Markets</a> &mdash; public figures, trends and
       real-world developments as data-driven markets. In beta on practice credits.
       <a href="https://peoplemarkets.xyz/">peoplemarkets.xyz</a>
+    </dd>
+    <dt>Co-founder</dt>
+    <dd>
+      <a href="{{ '/projects/techcurrent/' | relative_url }}">TechCurrent</a> &mdash; technology journalism across six
+      desks, where no story runs before an editor can defend every claim in it.
+      <a href="https://www.techcurrent.tech">techcurrent.tech</a>
     </dd>
     <dt>Founder</dt>
     <dd>

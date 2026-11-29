@@ -17,7 +17,8 @@ Online I go by **Antismart**, and **Onchain Chef** on X. Same person, same work.
 
 Right now that means three ventures: I co-founded
 [MicroCrop]({{ '/projects/microcrop/' | relative_url }}) with Mary Wangui,
-[People Markets]({{ '/projects/people-markets/' | relative_url }}) with Benaiah Wepundi, and founded
+[People Markets]({{ '/projects/people-markets/' | relative_url }}) with Benaiah Wepundi and
+[TechCurrent]({{ '/projects/techcurrent/' | relative_url }}) with Kelly Kabui, and founded
 [Nimba]({{ '/projects/nimba/' | relative_url }}).
 
 ## How I got into engineering
@@ -78,7 +79,9 @@ co-founders. [Nimba]({{ '/projects/nimba/' | relative_url }}) started because th
 need has to come from somewhere real, and I would rather build the instrument than assume the reading.
 [People Markets]({{ '/projects/people-markets/' | relative_url }}) started as a question about whether
 public information could be made legible as a market, and has spent its time since in beta, learning
-from people actually using it.
+from people actually using it. [TechCurrent]({{ '/projects/techcurrent/' | relative_url }}) is the
+odd one out and the one that has taught me the most about standards: a technology publication where
+no story runs before an editor can defend every claim in it.
 
 Co-founding has been its own education. A venture is not a repository with ambitions: there are
 decisions that are not mine to make alone, a market that is indifferent to how elegant the
