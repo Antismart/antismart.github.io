@@ -86,7 +86,32 @@ A few values were deliberately left blank rather than guessed. Each one is marke
 
 ## Deploying
 
-### GitHub Pages (what this repo is set up for)
+The site is live at **<https://antismart.github.io>**, served from the `gh-pages` branch of
+`Antismart/antismart.github.io`.
+
+### Current state: Actions is blocked, so deploys are manual
+
+`.github/workflows/deploy.yml` is meant to build on every push to `main` and push the result to
+`gh-pages`. **It cannot run right now** — GitHub reports _"the job was not started because your
+account is locked due to a billing issue"_, which fails every workflow in the account a few seconds
+after it starts. Clear that in [GitHub billing settings](https://github.com/settings/billing) and
+the automated deploy starts working with no changes to this repo.
+
+Note also that GitHub's own built-in Jekyll builder cannot build this site: al-folio v1 runs on the
+`al_*` gems, which the Pages builder does not allow. The Pages source must stay on the `gh-pages`
+branch holding pre-built output, never "main / Jekyll".
+
+**To deploy by hand in the meantime**, from a clean `main`:
+
+```bash
+LANG=en_US.UTF-8 JEKYLL_ENV=production bundle exec jekyll build && touch _site/.nojekyll
+```
+
+Then publish `_site/` to the `gh-pages` branch — `bin/deploy` automates exactly this. The
+`.nojekyll` file matters: without it GitHub tries to run Jekyll over the already-built output and
+the site breaks.
+
+### GitHub Pages settings
 
 `.github/workflows/deploy.yml` builds on every push to `main`/`master`, purges unused CSS, and pushes
 the result to the `gh-pages` branch.
@@ -102,7 +127,9 @@ the result to the `gh-pages` branch.
    If you would rather start from a clean history, delete the `.git` directory and `git init` fresh.
 
 2. **Settings → Pages → Source**: _Deploy from a branch_, branch `gh-pages`, folder `/ (root)`.
+   (Already set.)
 3. **Settings → Actions → General → Workflow permissions**: _Read and write permissions_.
+   (Already set.)
 4. Set `url` and `baseurl` in `_config.yml` to match where it lands:
    - user site, repo named `<user>.github.io` → `url: https://<user>.github.io`, `baseurl: ""`
    - project site, repo named `website` → `url: https://<user>.github.io`, `baseurl: /website`
