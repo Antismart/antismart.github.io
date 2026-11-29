@@ -1,7 +1,7 @@
 ---
 layout: page
 title: TechCurrent
-description: A technology news publication reporting what shipped, what broke, and what it means.
+description: A technology media platform covering AI, hardware, software, business, startups and crypto.
 img: assets/img/projects/techcurrent.svg
 og_image: /assets/img/og/techcurrent.png # 1200x630 PNG: social scrapers do not render SVG
 importance: 5
@@ -11,7 +11,7 @@ domain: Media &amp; publishing
 category: "Media & publishing"
 role: Co-founder
 stage: Live
-stack: [Next.js, TypeScript, Editorial systems, SEO]
+stack: [Next.js, TypeScript, Publishing platform, Ad serving, SEO]
 site: https://www.techcurrent.tech
 logo: assets/img/logos/techcurrent-logo.png
 toc:
@@ -20,17 +20,18 @@ toc:
 
 <p class="brand-plate is-wide"><img src="{{ '/assets/img/logos/techcurrent-logo.png' | relative_url }}" alt="TechCurrent logo" loading="eager"></p>
 
-<span class="eyebrow">Technology journalism &middot; Six desks &middot; Live</span>
+<span class="eyebrow">Technology media platform &middot; Six desks &middot; Live</span>
 
-TechCurrent is a technology news publication I co-founded with Kelly Kabui. Its line is
-_tech news at the speed of now_: breaking news, technical explanation and analysis, global from
-day one.
+TechCurrent is a technology media platform I co-founded with Kelly Kabui &mdash; the publication
+and the system it runs on. Its line is _tech news at the speed of now_: breaking news, technical
+explanation and analysis, global from day one.
 
 <table class="fact-table">
-  <tr><th>Stage</th><td>Live and publishing at <a href="https://www.techcurrent.tech">techcurrent.tech</a>.</td></tr>
-  <tr><th>My role</th><td><strong>Co-founder</strong> &mdash; the platform the publication runs on, and the product side of how stories reach readers. Co-founded with Kelly Kabui.</td></tr>
-  <tr><th>Desks</th><td>AI, hardware, software, business and policy, startups and African tech, crypto and onchain infrastructure.</td></tr>
+  <tr><th>Stage</th><td>Live at <a href="https://www.techcurrent.tech">techcurrent.tech</a>.</td></tr>
+  <tr><th>My role</th><td><strong>Co-founder</strong> &mdash; the platform itself: publishing, performance, distribution and ad serving. Co-founded with Kelly Kabui.</td></tr>
+  <tr><th>Coverage</th><td>Six desks: AI, hardware, software, business and policy, startups and African tech, crypto and onchain infrastructure.</td></tr>
   <tr><th>Model</th><td>Advertiser-supported, with a stated separation between the editorial desk and the business side.</td></tr>
+  <tr><th>Built with</th><td>Next.js and TypeScript, with the publishing, ad-serving and distribution layers in-house.</td></tr>
 </table>
 
 ## The gap it exists to close
@@ -43,6 +44,9 @@ has already been made.
 TechCurrent is an attempt at the third option: report what shipped, what broke and what it means,
 in hours rather than news cycles. The _current_ in the name is a promise about speed and a nod to
 the electricity underneath everything we cover.
+
+Building it as a platform rather than a blog is what makes that possible. Speed is not only an
+editorial habit; it is a property of the system a story has to travel through to reach a reader.
 
 ## The editorial rule
 
@@ -70,8 +74,8 @@ technology business stories, and they get reported as such.
 
 ## My side of it
 
-The publication is the product, so my work sits underneath it: the platform, performance,
-distribution and the mechanics of how a story reaches a reader.
+The platform is the product, and that is where my work sits: publishing, performance, distribution
+and the advertising that pays for it.
 
 A news site is a deceptively demanding piece of engineering. It is read by people who arrive from
 search and social with no patience, on connections that are not always good, and it has to stay

@@ -88,8 +88,8 @@ solutions to meaningful problems.
     </dd>
     <dt>Co-founder</dt>
     <dd>
-      <a href="{{ '/projects/techcurrent/' | relative_url }}">TechCurrent</a> &mdash; technology journalism across six
-      desks, where no story runs before an editor can defend every claim in it.
+      <a href="{{ '/projects/techcurrent/' | relative_url }}">TechCurrent</a> &mdash; a technology media platform
+      covering AI, hardware, software, business, startups and crypto.
       <a href="https://www.techcurrent.tech">techcurrent.tech</a>
     </dd>
     <dt>Founder</dt>

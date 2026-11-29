@@ -4,7 +4,7 @@ title: Projects
 permalink: /projects/
 nav: true
 nav_order: 3
-description: Three ventures I founded or co-founded, and the technical projects alongside them.
+description: Four ventures I founded or co-founded, and the technical work alongside them.
 display_categories:
   - "Climate & environment"
   - "Markets & financial technology"
@@ -12,7 +12,7 @@ display_categories:
   - "Media & publishing"
 ---
 
-Most of my work sits in four places: three ventures I founded or co-founded, and one technical
+Most of my work sits in five places: four ventures I founded or co-founded, and one technical
 project. They are grouped below by the kind of problem they address.
 
 Each has its own page with the problem behind it, what I actually built, where it stands today, and

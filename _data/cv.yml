@@ -21,7 +21,7 @@ cv:
     environmental data infrastructure, markets and decentralized systems. Co-founder of MicroCrop
     (climate risk and parametric agricultural insurance; Founders Forge Cohort 1, Founder School,
     and the BimaLab Insurtech Accelerator 2026-2027 cohort), People Markets (social-data market
-    simulation, in beta) and TechCurrent (a live technology news publication), and founder of Nimba
+    simulation, in beta) and TechCurrent (a live technology media platform), and founder of Nimba
     (weather and environmental data infrastructure). Professional
     experience spans web and mobile engineering and open source contribution, alongside a security
     project exploring policy-based authorization and verifiable signing. Comfortable taking an idea
@@ -117,12 +117,12 @@ cv:
         start_date: "" # TODO
         end_date: "" # TODO
         summary: >
-          Technology news publication reporting across six desks — AI, hardware, software, business
-          and policy, startups and African tech, and crypto. Live and advertiser-supported.
+          Technology media platform covering six desks — AI, hardware, software, business and
+          policy, startups and African tech, and crypto. Live and advertiser-supported.
           Co-founded with Kelly Kabui. techcurrent.tech
         highlights:
-          - Platform, performance and distribution — the engineering a newsroom publishes on.
-          - Editorial standard: no story runs before a human editor can defend every claim in it.
+          - The platform itself — publishing, performance, distribution and ad serving.
+          - Built on Next.js and TypeScript, with the publishing and ad layers in-house.
 
       - company: Tublian
         position: Open Source Developer Intern

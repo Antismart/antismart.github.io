@@ -80,8 +80,8 @@ need has to come from somewhere real, and I would rather build the instrument th
 [People Markets]({{ '/projects/people-markets/' | relative_url }}) started as a question about whether
 public information could be made legible as a market, and has spent its time since in beta, learning
 from people actually using it. [TechCurrent]({{ '/projects/techcurrent/' | relative_url }}) is the
-odd one out and the one that has taught me the most about standards: a technology publication where
-no story runs before an editor can defend every claim in it.
+odd one out and the one that has taught me the most about standards: a technology media platform,
+where the product is both the coverage and the system it is published through.
 
 Co-founding has been its own education. A venture is not a repository with ambitions: there are
 decisions that are not mine to make alone, a market that is indifferent to how elegant the
