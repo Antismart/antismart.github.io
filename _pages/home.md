@@ -15,13 +15,23 @@ social: false
 ---
 
 <div class="profile float-right">
-  <img
-    src="{{ '/assets/img/profile.jpg' | relative_url }}"
-    alt="Moses Timbwa, photographed from the chest up against a striped grey and cream wall."
-    width="533"
-    height="666"
-    loading="eager"
-  >
+  <picture>
+    <source
+      type="image/webp"
+      srcset="{{ '/assets/img/profile-400.webp' | relative_url }} 400w, {{ '/assets/img/profile-800.webp' | relative_url }} 800w"
+      sizes="(min-width: 576px) 30vw, 180px"
+    >
+    <img
+      src="{{ '/assets/img/profile-800.jpg' | relative_url }}"
+      srcset="{{ '/assets/img/profile-400.jpg' | relative_url }} 400w, {{ '/assets/img/profile-800.jpg' | relative_url }} 800w"
+      sizes="(min-width: 576px) 30vw, 180px"
+      alt="Moses Timbwa, photographed from the chest up against a striped grey and cream wall."
+      width="800"
+      height="1001"
+      loading="eager"
+      decoding="async"
+    >
+  </picture>
   <div class="more-info">
     <p>Nairobi, Kenya</p>
     <p>Engineering and ventures, in progress</p>

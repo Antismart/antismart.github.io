@@ -16,8 +16,8 @@ overlap, where a technical decision and a product decision turn out to be the sa
 Online I go by **Antismart**, and **Onchain Chef** on X. Same person, same work.
 
 Right now that means three ventures: I co-founded
-[MicroCrop]({{ '/projects/microcrop/' | relative_url }}) with Mary Wangui, co-founded
-[People Markets]({{ '/projects/people-markets/' | relative_url }}), and founded
+[MicroCrop]({{ '/projects/microcrop/' | relative_url }}) with Mary Wangui,
+[People Markets]({{ '/projects/people-markets/' | relative_url }}) with Benaiah Wepundi, and founded
 [Nimba]({{ '/projects/nimba/' | relative_url }}).
 
 ## How I got into engineering

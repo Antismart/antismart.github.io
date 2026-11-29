@@ -861,8 +861,16 @@ footer.sticky-bottom {
     }
   }
 
+  // The <picture> wrapper would otherwise sit inline and leave a gap under the photo.
+  picture {
+    display: block;
+    line-height: 0;
+  }
+
   img {
     border-radius: 3px;
+    width: 100%;
+    height: auto;
   }
 }
 
