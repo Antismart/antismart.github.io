@@ -23,6 +23,10 @@ Keyring is a technical project exploring programmable authorization and verifiab
 what it takes for an application to say _this request is allowed, here is the signature, and here is
 how you can check that for yourself._
 
+It is the blockchain work of mine written up in most depth here, which is why it carries this part
+of the site. It is the example rather than the extent &mdash; the rest spans EVM chains, Solana and
+Flow, and is mostly client or private work.
+
 <table class="fact-table">
   <tr><th>Stage</th><td>Technical project. The signing lifecycle runs against <strong>NEAR testnet</strong> MPC — real signing, test network.</td></tr>
   <tr><th>My role</th><td>Author — architecture, contract design, signing lifecycle, SDK and interface surface.</td></tr>

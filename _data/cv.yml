@@ -234,9 +234,9 @@ cv:
       - name: Backend
         keywords: "Node.js, Express, MongoDB, PostgreSQL, Prisma, REST APIs"
       - name: Mobile
-        keywords: "Android, Kotlin, Jetpack Compose, Flutter"
+        keywords: "iOS, Android, Kotlin, Jetpack Compose, Flutter"
       - name: Blockchain & Web3
-        keywords: "Solidity, Hardhat, Foundry, StarkNet, Cairo, Chainlink, IPFS, smart contracts"
+        keywords: "Solidity, smart contracts, EVM chains, Solana, NEAR, Flow, StarkNet, Cairo, Hardhat, Foundry, Chainlink, IPFS"
       - name: Engineering & infrastructure
         keywords: "Git, GitHub, Linux, Docker, Vercel, cloud infrastructure"
 

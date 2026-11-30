@@ -12,7 +12,7 @@ description: "Software engineer and founder in Nairobi, Kenya. Co-founder of Mic
 footer_text: >
   Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the
   <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> theme.
-keywords: Moses Timbwa, Antismart, Onchain Chef, AI automation, AI automation consultant, workflow automation, AI agents, MCP, blockchain developer, blockchain consultant, smart contract developer, freelance software engineer, Nairobi, Kenya, NEAR, Solidity, founder # add your own keywords or leave empty
+keywords: Moses Timbwa, Antismart, Onchain Chef, AI automation, AI automation consultant, workflow automation, AI agents, MCP, blockchain developer, blockchain consultant, smart contract developer, Solana developer, EVM, Flow, iOS and Android developer, freelance software engineer, Nairobi, Kenya, NEAR, Solidity, founder # add your own keywords or leave empty
 # Online aliases, emitted as schema.org alternateName so searches for either name
 # resolve to this person. Add or remove freely.
 aliases:
@@ -25,8 +25,11 @@ aliases:
 expertise:
   - Blockchain engineering
   - Smart contract development
-  - NEAR Protocol
   - Solidity
+  - EVM chains
+  - Solana
+  - NEAR Protocol
+  - Flow blockchain
   - Multi-party computation signing
   - AI automation
   - Workflow automation

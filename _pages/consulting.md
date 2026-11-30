@@ -53,11 +53,14 @@ and it means I will tell you when something is outside what I can do well.
 
 <div class="rule-heading"><h2>What I will not pretend</h2></div>
 
-Blockchain is where my public depth is: [Keyring]({{ '/projects/keyring/' | relative_url }}) is a
-working signing lifecycle on NEAR, and the project page goes into the architecture rather than the
-summary. On the AI side, the agent-infrastructure work is visible in that same project; the
-automation work is client work and is not written up here yet, so judge that half on a conversation
-rather than on this page.
+Blockchain is where my depth is, across EVM chains, Solana, NEAR and Flow.
+[Keyring]({{ '/projects/keyring/' | relative_url }}) is the one written up in public &mdash; a
+working signing lifecycle on NEAR, documented at architecture level rather than as a summary
+&mdash; but it is the example, not the extent. Most of the rest is client and private work.
+
+The same applies on the AI side: the agent-infrastructure work is visible in that same project,
+while the automation work is client work and is not written up here. Judge both on a conversation
+rather than on what this site happens to show.
 
 What I do not do: model training, fine-tuning, and research. If that is what you need, I am not the
 right call, and I would rather say so now than three weeks in.

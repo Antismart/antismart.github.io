@@ -23,17 +23,23 @@ availability:
 areas:
   - name: Blockchain engineering
     summary: >
-      Smart contracts and the systems around them: the parts that are hard to change
-      once they are deployed, and expensive to get wrong.
+      Smart contracts and the systems around them, across several chains: the parts
+      that are hard to change once deployed, and expensive to get wrong.
     items:
       - label: Smart contract development
-        detail: Solidity and Rust, with Hardhat or Foundry. NEAR and EVM chains; StarkNet and Cairo.
+        detail: Solidity and Rust, with Hardhat or Foundry. Shipped on EVM chains, Solana, NEAR and Flow; also StarkNet and Cairo.
+      - label: Multi-chain work
+        detail: Picking the chain the product actually needs rather than the one I know best, and porting between them when that turns out to be wrong.
       - label: Authorization and signing architecture
         detail: Policy engines, access control, MPC signing, domain-separated commitments, and verification a third party can run.
       - label: Protocol and dApp integration
         detail: Chainlink, IPFS, wallet and signing flows, and the backend a contract actually talks to.
       - label: Design and architecture review
         detail: Reading a system before it ships and saying plainly where the trust assumptions are.
+    # Keyring is the deepest write-up, not the whole of the blockchain work — most
+    # of the rest is client or private work.
+    # TODO (Moses): a second blockchain project page (Solana, EVM or Flow) would make
+    # this area look as broad on the site as it is in practice.
     proof_label: Keyring, an end-to-end signing lifecycle on NEAR
     proof_url: /projects/keyring/
 
@@ -75,8 +81,8 @@ areas:
         detail: TypeScript, React and Next.js, with Node, Postgres or MongoDB behind it.
       - label: Data and API infrastructure
         detail: Ingest, storage and the programmatic interface other people's systems consume.
-      - label: Android
-        detail: Kotlin and Jetpack Compose.
+      - label: Mobile, iOS and Android
+        detail: Native Android in Kotlin and Jetpack Compose, and cross-platform with Flutter when one codebase makes more sense.
     proof_label: The ventures on the projects page
     proof_url: /projects/
 

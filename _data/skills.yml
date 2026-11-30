@@ -14,8 +14,10 @@
 - group: Backend
   items: [Node.js, Express, MongoDB, PostgreSQL, Prisma, REST APIs]
 
+# TODO (Moses): add Swift / SwiftUI here if you write native iOS too. Listed as the
+# platform only, since you said iOS and Android without naming the native stack.
 - group: Mobile
-  items: [Android, Kotlin, Jetpack Compose, Flutter]
+  items: [iOS, Android, Kotlin, Jetpack Compose, Flutter]
 
 # TODO (Moses): swap in the actual tools you reach for — model providers,
 # orchestration, whatever you run automations on. Kept at category level here
@@ -24,7 +26,7 @@
   items: [LLM APIs, Agent workflows, Model Context Protocol (MCP), Workflow automation, API integration]
 
 - group: Blockchain & Web3
-  items: [Solidity, Hardhat, Foundry, StarkNet, Cairo, Chainlink, IPFS, Smart contracts]
+  items: [Solidity, Smart contracts, EVM chains, Solana, NEAR, Flow, StarkNet, Cairo, Hardhat, Foundry, Chainlink, IPFS]
 
 - group: Engineering & infrastructure
   items: [Git, GitHub, Linux, Docker, Vercel, Cloud infrastructure]
