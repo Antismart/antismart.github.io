@@ -12,6 +12,12 @@ description: Have an interesting idea, a technical challenge, or an opportunity 
 I read everything that arrives. I'm most useful to you if you say what you're building and what
 you're stuck on &mdash; that's a far better opening than a generic introduction.
 
+{% if site.data.services.availability.open %}
+If you're here about **freelance or consulting work**, the
+[consulting page]({{ '/consulting/' | relative_url }}) covers what I take on. A paragraph about the
+problem and a repository link is enough to start.
+{% endif %}
+
 <ul class="contact-list">
   {% if s.email and s.email != "" %}
     <li>

@@ -339,7 +339,26 @@
           "@type": "PostalAddress",
           "addressLocality": "Nairobi",
           "addressCountry": "KE"
-        }{% if sameaslinks != blank %},
+        }{% if site.expertise %},
+        {% comment %}LOCAL: what he can be hired for, for the entity graph.{% endcomment %}
+        "knowsAbout": {{ site.expertise | jsonify }}{% endif %}
+        {%- if site.data.services.availability.open %},
+        "makesOffer": [
+          {% for area in site.data.services.areas %}
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": {{ area.name | strip | jsonify }},
+              "description": {{ area.summary | strip_newlines | strip | jsonify }},
+              "provider": { "@type": "Person", "name": {{ author_name | strip | jsonify }} },
+              "areaServed": "Worldwide"
+            },
+            "url": {{ '/consulting/' | absolute_url | jsonify }}
+          }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ]
+        {%- endif %}{% if sameaslinks != blank %},
         "sameAs": {{ sameaslinks | jsonify }}{% endif %}
       }
     </script>

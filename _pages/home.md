@@ -70,6 +70,14 @@ solutions to meaningful problems.
     <a href="{{ '/cv/' | relative_url }}">CV</a>
   </div>
 
+{% if site.data.services.availability.open %}
+  <p class="availability">
+    <span class="status-pill">{{ site.data.services.availability.note }}</span>
+    <span>Blockchain engineering and AI agent infrastructure &mdash;
+      <a href="{{ '/consulting/' | relative_url }}">what I take on</a>.</span>
+  </p>
+  {% endif %}
+
   <!-- Current focus. Edit these three lines as things change; this is deliberately
        a statement of what I am working on, not a claim about availability. -->
   <dl class="currently">

@@ -12,12 +12,25 @@ description: "Software engineer and founder in Nairobi, Kenya. Co-founder of Mic
 footer_text: >
   Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the
   <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> theme.
-keywords: Moses Timbwa, Antismart, Onchain Chef, software engineer, founder, Nairobi, Kenya, climate technology, parametric insurance, weather stations, NEAR, smart contracts # add your own keywords or leave empty
+keywords: Moses Timbwa, Antismart, Onchain Chef, blockchain developer, blockchain consultant, smart contract developer, AI agent infrastructure, MCP, freelance software engineer, Nairobi, Kenya, NEAR, Solidity, founder # add your own keywords or leave empty
 # Online aliases, emitted as schema.org alternateName so searches for either name
 # resolve to this person. Add or remove freely.
 aliases:
   - Antismart
   - Onchain Chef
+
+# Emitted as schema.org knowsAbout on the home page. Keep these to things the site
+# actually evidences — a long list of unsupported topics is worth less than a short
+# honest one.
+expertise:
+  - Blockchain engineering
+  - Smart contract development
+  - NEAR Protocol
+  - Solidity
+  - Multi-party computation signing
+  - AI agent infrastructure
+  - Model Context Protocol
+  - Full-stack web development
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.

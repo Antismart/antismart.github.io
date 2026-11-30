@@ -2,8 +2,9 @@
 layout: page
 title: Recognition
 permalink: /recognition/
-nav: true
-nav_order: 5
+# Kept out of the top nav to leave room for Consulting; linked from the home page,
+# About and the MicroCrop project page, which is where it is relevant.
+nav: false
 description: Hackathon results and founder-program milestones connected to my work as a software engineer and co-founder.
 ---
 

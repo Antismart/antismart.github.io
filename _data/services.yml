@@ -1,0 +1,74 @@
+# Freelance and consulting offer, rendered by _pages/consulting.md.
+#
+# Rule for this file: every line should be something the site already shows evidence
+# for, or something you can talk through in detail on a first call. A services page
+# that over-claims is worse than a short one, because the first conversation exposes
+# it. Where the evidence lives on this site, `proof` links to it.
+#
+# ---------------------------------------------------------------------------
+# TODO (Moses): the AI section below is deliberately narrow. The only AI
+# engineering this site currently evidences is Keyring's MCP interface and its
+# policy gate for autonomous callers. If you also do LLM application work, RAG,
+# evaluation, fine-tuning or data pipelines, add them here and add a matching
+# skills group to _data/skills.yml — otherwise the claim has nothing behind it.
+# ---------------------------------------------------------------------------
+
+availability:
+  open: true # set to false and the banner and pill disappear site-wide
+  note: Taking on freelance and consulting work.
+
+areas:
+  - name: Blockchain engineering
+    summary: >
+      Smart contracts and the systems around them: the parts that are hard to change
+      once they are deployed, and expensive to get wrong.
+    items:
+      - label: Smart contract development
+        detail: Solidity and Rust, with Hardhat or Foundry. NEAR and EVM chains; StarkNet and Cairo.
+      - label: Authorization and signing architecture
+        detail: Policy engines, access control, MPC signing, domain-separated commitments, and verification a third party can run.
+      - label: Protocol and dApp integration
+        detail: Chainlink, IPFS, wallet and signing flows, and the backend a contract actually talks to.
+      - label: Design and architecture review
+        detail: Reading a system before it ships and saying plainly where the trust assumptions are.
+    proof_label: Keyring, an end-to-end signing lifecycle on NEAR
+    proof_url: /projects/keyring/
+
+  - name: AI agent infrastructure
+    summary: >
+      The plumbing that lets an autonomous agent act on real systems without being
+      given unrestricted permission to do so.
+    items:
+      - label: MCP servers and tool interfaces
+        detail: Exposing a system to an agent through a typed, well-scoped Model Context Protocol surface.
+      - label: Guardrails for agent actions
+        detail: Policy-gated operations, so "the agent holds the key" stops being the only rule enforcing anything.
+      - label: Verifiable audit trails
+        detail: Making what an agent did checkable afterwards by someone who does not trust it.
+    proof_label: Keyring's MCP interface and policy gate
+    proof_url: /projects/keyring/
+
+  - name: Product engineering
+    summary: >
+      Taking something from problem definition to a working product, when the
+      constraint is shipping rather than research.
+    items:
+      - label: Full-stack web
+        detail: TypeScript, React and Next.js, with Node, Postgres or MongoDB behind it.
+      - label: Data and API infrastructure
+        detail: Ingest, storage and the programmatic interface other people's systems consume.
+      - label: Android
+        detail: Kotlin and Jetpack Compose.
+    proof_label: The ventures on the projects page
+    proof_url: /projects/
+
+# How an engagement tends to be shaped. Deliberately no rates, no turnaround promises
+# and no availability window: quote those per engagement rather than on a page that
+# goes stale.
+engagements:
+  - name: Review
+    detail: A focused read of an existing design, contract or signing flow, written up with what I would change and why.
+  - name: Build
+    detail: A defined piece of work with an agreed outcome — a contract, an integration, an MCP surface, a service.
+  - name: Ongoing
+    detail: Regular time on a team that needs the depth without a full-time hire.

@@ -1116,6 +1116,88 @@ footer.sticky-bottom {
 }
 
 // -----------------------------------------------------------------------------
+// Consulting
+// -----------------------------------------------------------------------------
+
+.service-summary {
+  max-width: 64ch;
+  color: var(--brand-ink-soft);
+  margin-bottom: 1.25rem;
+}
+
+.service-list {
+  display: grid;
+  grid-template-columns: minmax(0, 14rem) 1fr;
+  gap: 0 2rem;
+  margin: 0 0 1.5rem;
+  border-top: 1px solid var(--brand-rule);
+
+  dt {
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.85rem 0 0;
+    border-top: 1px solid var(--brand-rule);
+    color: var(--brand-ink);
+  }
+
+  dt:first-of-type,
+  dt:first-of-type + dd {
+    border-top: 0;
+  }
+
+  dd {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--brand-ink-soft);
+    padding: 0.85rem 0 0.9rem;
+    border-top: 1px solid var(--brand-rule);
+    max-width: 58ch;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .service-list {
+    grid-template-columns: 1fr;
+
+    dt {
+      padding-bottom: 0.15rem;
+    }
+
+    dt + dd {
+      border-top: 0;
+      padding-top: 0;
+    }
+  }
+}
+
+.service-proof {
+  font-family: var(--brand-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--brand-ink-soft);
+  margin: -0.5rem 0 0;
+}
+
+// Availability banner on the home page.
+.availability {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  border: 1px solid var(--brand-rule-strong);
+  border-left: 2px solid var(--brand-accent);
+  border-radius: 2px;
+  padding: 0.85rem 1.1rem;
+  margin: 2rem 0 0;
+  font-size: 0.95rem;
+
+  a {
+    font-weight: 500;
+  }
+}
+
+// -----------------------------------------------------------------------------
 // Contact
 // -----------------------------------------------------------------------------
 
