@@ -6,11 +6,14 @@
 # it. Where the evidence lives on this site, `proof` links to it.
 #
 # ---------------------------------------------------------------------------
-# TODO (Moses): the AI section below is deliberately narrow. The only AI
-# engineering this site currently evidences is Keyring's MCP interface and its
-# policy gate for autonomous callers. If you also do LLM application work, RAG,
-# evaluation, fine-tuning or data pipelines, add them here and add a matching
-# skills group to _data/skills.yml — otherwise the claim has nothing behind it.
+# TODO (Moses): two things on the AI area.
+#   1. Trim any sub-item you do not actually want to be hired for. It is better
+#      to offer three things precisely than six things vaguely.
+#   2. It has no `proof_url` for the automation half, because this site does not
+#      yet show a finished automation. Keyring evidences the agent-infrastructure
+#      half only. One short write-up of an automation you have shipped — what was
+#      manual, what runs now, what it is allowed to do — would be the single
+#      highest-value addition to this page.
 # ---------------------------------------------------------------------------
 
 availability:
@@ -34,10 +37,25 @@ areas:
     proof_label: Keyring, an end-to-end signing lifecycle on NEAR
     proof_url: /projects/keyring/
 
+  - name: AI automation
+    summary: >
+      Work that a person is currently doing by hand because it needs judgement, moved
+      onto a model and wired into the systems it has to read from and write back to.
+    items:
+      - label: Workflow automation
+        detail: Finding the step in a process that actually needs judgement, putting a model on it, and automating the rest around it.
+      - label: System integration
+        detail: Connecting the automation to the tools the work already lives in — APIs, webhooks, databases, queues.
+      - label: Document and data processing
+        detail: Extracting structure from messy input, and handling what to do when the model is unsure rather than pretending it never is.
+      - label: Internal tools and assistants
+        detail: Interfaces over your own data for the people who need to ask it questions.
+
   - name: AI agent infrastructure
     summary: >
-      The plumbing that lets an autonomous agent act on real systems without being
-      given unrestricted permission to do so.
+      The plumbing that lets an agent act on real systems without being handed
+      unrestricted permission to do so. This is where automation stops being a script
+      and starts needing a security model.
     items:
       - label: MCP servers and tool interfaces
         detail: Exposing a system to an agent through a typed, well-scoped Model Context Protocol surface.
