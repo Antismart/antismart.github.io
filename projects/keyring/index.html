@@ -1,0 +1,229 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Keyring | Moses Timbwa </title> <meta name="author" content="Moses Timbwa"> <meta name="description" content="Policy-based authorization and verifiable signing — a NEAR smart-contract policy engine, MPC signing of domain-separated commitments, and independent verification."> <meta name="keywords" content="Moses Timbwa, Antismart, Onchain Chef, AI automation, AI automation consultant, workflow automation, AI agents, MCP, blockchain developer, blockchain consultant, smart contract developer, Solana developer, EVM, Flow, iOS and Android developer, freelance software engineer, Nairobi, Kenya, NEAR, Solidity, founder"> <meta property="og:site_name" content="Moses Timbwa"> <meta property="og:type" content="website"> <meta property="og:title" content="Moses Timbwa | Keyring"> <meta property="og:url" content="https://antismart.github.io/projects/keyring/"> <meta property="og:description" content="Policy-based authorization and verifiable signing — a NEAR smart-contract policy engine, MPC signing of domain-separated commitments, and independent verification."> <meta property="og:image" content="https://antismart.github.io/assets/img/og/keyring.png"> <meta property="og:image:width" content="1200"> <meta property="og:image:height" content="630"> <meta property="og:image:alt" content="Keyring — Moses Timbwa"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="Keyring"> <meta name="twitter:description" content="Policy-based authorization and verifiable signing — a NEAR smart-contract policy engine, MPC signing of domain-separated commitments, and independent verification."> <meta name="twitter:image" content="https://antismart.github.io/assets/img/og/keyring.png"> <meta name="twitter:image:alt" content="Keyring — Moses Timbwa"> <meta name="twitter:site" content="@antismart_"> <meta name="twitter:creator" content="@antismart_"> <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "url": "https://antismart.github.io/projects/keyring/",
+        "name": "Keyring",
+        "description": "Policy-based authorization and verifiable signing — a NEAR smart-contract policy engine, MPC signing of domain-separated commitments, and independent verification.",
+        "inLanguage": "en",
+        "primaryImageOfPage": "https://antismart.github.io/assets/img/og/keyring.png",
+        "isPartOf": { "@type": "WebSite", "name": "Moses Timbwa", "url": "https://antismart.github.io/" },
+        "author": { "@type": "Person", "name": "Moses Timbwa", "url": "https://antismart.github.io/" }
+      }
+    </script> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 980px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tocbot@4.36.4/dist/tocbot.css" integrity="sha256-zTN0r+0OKaIv2xqeNNIYxNk0pWJ6+IqPGc1iDgVzWF0=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..600&amp;family=Inter:wght@300..700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/favicon.svg?v=429b5d5ff549af166847c805222c4f7a"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://antismart.github.io/projects/keyring/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Moses Timbwa </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">Home </a> </li> <li class="nav-item "> <a class="nav-link" href="/about/">About </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">Projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/consulting/">Consulting </a> </li> <li class="nav-item "> <a class="nav-link" href="/experience/">Experience </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">Writing </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/contact/">Contact </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="row"> <div class="col-sm-3"> <nav id="toc-sidebar" class="sticky-top toc toc-sidebar" aria-label="Table of contents" data-toc-collapse="expanded" data-toc-collapse-depth=""></nav> </div> <div class="col-sm-9"> <div class="post"> <header class="post-header"> <h1 class="post-title">Keyring</h1> <p class="post-description">Policy-based authorization and verifiable signing — a NEAR smart-contract policy engine, MPC signing of domain-separated commitments, and independent verification.</p> </header> <article> <p><span class="eyebrow">Authorization · Verifiable signing · Developer tooling</span></p> <p>Keyring is a technical project exploring programmable authorization and verifiable signing workflows: what it takes for an application to say <em>this request is allowed, here is the signature, and here is how you can check that for yourself.</em></p> <p>It is the blockchain work of mine written up in most depth here, which is why it carries this part of the site. It is the example rather than the extent — the rest spans EVM chains, Solana and Flow, and is mostly client or private work.</p> <table class="fact-table"> <tr> <th>Stage</th> <td>Technical project. The signing lifecycle runs against <strong>NEAR testnet</strong> MPC — real signing, test network.</td> </tr> <tr> <th>My work</th> <td>Architecture, contract design, signing lifecycle, SDK and interface surface.</td> </tr> <tr> <th>Repository</th> <td><a href="https://github.com/Antismart/keyring" rel="external nofollow noopener" target="_blank">github.com/Antismart/keyring</a></td> </tr> <tr> <th>Pieces</th> <td>NEAR smart-contract policy engine · access control · MPC signing · domain-separated commitments · independent verification · typed SDK and MCP interface.</td> </tr> </table> <h2 id="the-problem-a-signature-that-means-too-little">The problem: a signature that means too little</h2> <p>A key that can sign anything is an authorization system with exactly one rule: <em>hold the key</em>. That is the default most applications inherit, and it fails in two directions at once.</p> <p>It is too coarse at the moment of signing. “Can this actor sign?” is the only question asked, when the question that matters is “can this actor sign <em>this</em>, <em>now</em>, under <em>these</em> conditions?” Intent, limits, context and the specific object being authorized all collapse into a single yes.</p> <p>And it is too weak afterwards. A raw signature over an opaque blob tells a verifier that <em>someone</em> with the key signed <em>something</em>. It does not say what the signer believed they were approving, or which system and which operation the approval belongs to. Lift that signature into a different context and, cryptographically, it is still valid.</p> <p>Keyring is an exploration of what the alternative looks like when both halves are addressed: authorization as policy a contract evaluates, and signatures bound to a commitment that states what was approved.</p> <h2 id="architecture">Architecture</h2> <figure class="figure-plate"> <img src="/assets/img/projects/keyring-architecture.svg" alt="Diagram: a caller using the typed SDK or MCP interface reaches a NEAR smart-contract policy engine holding authorization policy and access control. The decision is allow or deny. An allowed request becomes a domain-separated commitment, which NEAR MPC signs on testnet. The signature and commitment then go to an independent verifier."> <figcaption>The Gate C signing lifecycle: policy evaluation, commitment construction, MPC signing, independent verification.</figcaption> </figure> <p>The design treats signing as a lifecycle with a gate in front of it — the <strong>Gate C</strong> architecture — rather than as a function call. Four stages, each with a different trust property.</p> <h3 id="1-the-policy-engine-as-a-smart-contract">1. The policy engine, as a smart contract</h3> <p>Authorization rules live in a NEAR smart contract rather than in application code. That placement is the point. Policy in application code is advisory: it is whatever the deployed binary happens to do today, and it changes when someone pushes. Policy in a contract is public, versioned, and evaluated somewhere the application does not control. A caller cannot talk its way past it, and an operator cannot quietly relax it without leaving a record.</p> <p>It also makes the rules auditable by people who are not trusted to read the source. Anyone can inspect the policy that governs a key.</p> <h3 id="2-access-control">2. Access control</h3> <p>Underneath the policy sits the question of who is allowed to propose a request at all — which identities exist, what each is entitled to reach, and how entitlements are granted and revoked. Separating this from the policy rules keeps both tractable: identity and entitlement on one side, the conditions a specific operation must satisfy on the other.</p> <h3 id="3-domain-separated-commitments">3. Domain-separated commitments</h3> <p>This is the part I find most interesting, and the part most often skipped.</p> <p>Before anything is signed, the request is turned into a <strong>commitment</strong>: a canonical value that encodes what is being authorized. The commitment is <strong>domain-separated</strong> — the encoding binds the value to its context, so that a commitment produced for one purpose cannot be reinterpreted as a valid commitment for another.</p> <p>Domain separation is cheap and the absence of it is a classic source of real vulnerabilities. Without it, two different operations can collide onto the same bytes, and a signature legitimately obtained for the harmless one is also a valid signature for the dangerous one. Making the domain part of what gets hashed closes that door structurally rather than by convention.</p> <p>It also gives the verifier something concrete to work with. The signature is not over an opaque blob; it is over a value that can be re-derived from the request, which is what makes the last stage possible.</p> <h3 id="4-mpc-signing">4. MPC signing</h3> <p>Signing goes through NEAR’s multi-party computation signing rather than a key held by the application. No single party holds the private key; the signature is produced collaboratively.</p> <p>The security argument is straightforward — there is no key file to exfiltrate — but the architectural argument is the one that shaped the design. When signing is a protocol rather than a local call, the gate in front of it is not a software check that a compromised process can skip. Policy evaluation becomes part of the path to a signature instead of a courtesy in front of it.</p> <p>The lifecycle runs against <strong>NEAR testnet</strong>: real MPC signing against a test network, which is the right place for a project at this stage.</p> <h3 id="5-independent-verification">5. Independent verification</h3> <p>The output is designed to be checkable by someone who does not trust the signer. A verifier takes the request, re-derives the domain-separated commitment, and checks the signature against it. If the re-derived commitment does not match what was signed, verification fails — no appeal to the signer’s good behaviour required.</p> <p>This is the property that makes the rest of it worth building. Policy enforcement you have to take on faith is documentation; policy enforcement that produces independently checkable evidence is a security control.</p> <h2 id="developer-surface">Developer surface</h2> <p>An authorization system people route around is not an authorization system, so the interface got real attention.</p> <p><strong>A typed SDK.</strong> Request construction, policy interaction and verification are exposed through typed interfaces, so that the shape of a request and what a verification result actually guarantees are visible at the call site rather than buried in documentation. For a system whose value is precision about what was authorized, a stringly-typed API would undercut the whole premise.</p> <p><strong>An MCP interface.</strong> Keyring also exposes a Model Context Protocol surface, which lets an agent interact with the signing workflow through the same policy gate as any other caller. This is the case that motivates the architecture most clearly: an autonomous caller is exactly the situation where “the holder of the key may sign anything” is an unacceptable rule, and where policy that a contract enforces — plus evidence a third party can verify — is worth the extra machinery.</p> <h2 id="what-ive-taken-from-it">What I’ve taken from it</h2> <p>Three things.</p> <p>The first is that <strong>placement is a security property</strong>. The same rule means something different in application code, in a library, and in a contract — not because the logic changes, but because who can change it does.</p> <p>The second is that <strong>the interesting work in cryptographic systems is at the boundaries</strong>. The primitives are not the hard part. What gets hashed, what the signature is understood to cover, and what a verifier can conclude without trusting anyone — that is where the design lives, and where the bugs live too.</p> <p>The third is about tooling. Building the SDK alongside the protocol changed the protocol. Several design decisions came from noticing that a correct call was awkward to write, which is usually a signal that the model underneath is wrong rather than that the API needs sugar.</p> <ul class="project-links"> <li><a href="https://github.com/Antismart/keyring" rel="external nofollow noopener" target="_blank">Repository →</a></li> </ul> </article> </div> </div> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Moses Timbwa. Built with <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> and the <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="external nofollow noopener">al-folio</a> theme. Last updated: November 30, 2026. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script defer src="https://cdn.jsdelivr.net/npm/tocbot@4.36.4/dist/tocbot.min.js" integrity="sha256-lo/r+jQ81wWrxdIiiiEEd538z4+dTJTt+leOuAS7GCw=" crossorigin="anonymous"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-home",
+    title: "Home",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-about",
+          title: "About",
+          description: "Engineer by craft. Founder by curiosity. Builder by nature.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/about/";
+          },
+        },{id: "nav-projects",
+          title: "Projects",
+          description: "Ventures I have built, and the technical work alongside them.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-consulting",
+          title: "Consulting",
+          description: "Freelance and consulting work on blockchain engineering, AI automation, and product build.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/consulting/";
+          },
+        },{id: "nav-experience",
+          title: "Experience",
+          description: "Roles, community work, and the tools I build with.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/experience/";
+          },
+        },{id: "nav-writing",
+          title: "Writing",
+          description: "Engineering notes, lessons from building products, and work-in-progress thinking.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Roles, education, projects, skills and community work &amp;mdash; generated from a single data file.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "nav-contact",
+          title: "Contact",
+          description: "Have an interesting idea, a technical challenge, or an opportunity to collaborate? I&#39;d be happy to hear from you.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/contact/";
+          },
+        },{id: "post-lessons-from-building-in-public",
+        
+          title: "Lessons from Building in Public",
+        
+        description: "What shipping early and visibly actually costs, what it returns, and the parts nobody puts in the thread.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/lessons-from-building-in-public/";
+          
+        },
+      },{id: "post-from-developer-to-product-builder",
+        
+          title: "From Developer to Product Builder",
+        
+        description: "The slow shift from measuring work by the quality of the code to measuring it by whether anyone needed the code.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/from-developer-to-product-builder/";
+          
+        },
+      },{id: "post-exploring-zero-knowledge-proofs",
+        
+          title: "Exploring Zero-Knowledge Proofs",
+        
+        description: "Working notes on proving a statement without revealing what makes it true — and where that is actually useful.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/exploring-zero-knowledge-proofs/";
+          
+        },
+      },{id: "post-what-i-39-m-learning-about-building-startups-in-africa",
+        
+          title: "What I&#39;m Learning About Building Startups in Africa",
+        
+        description: "Notes from building from Nairobi — infrastructure assumptions, distribution, and which imported advice survives the trip.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/building-startups-in-africa/";
+          
+        },
+      },{id: "post-building-products-as-a-software-engineer",
+        
+          title: "Building Products as a Software Engineer",
+        
+        description: "What changes in day-to-day engineering when you are also responsible for whether the thing is worth building.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/building-products-as-a-software-engineer/";
+          
+        },
+      },{id: "projects-keyring",
+          title: 'Keyring',
+          description: "Policy-based authorization and verifiable signing — a NEAR smart-contract policy engine, MPC signing of domain-separated commitments, and independent verification.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/keyring/";
+            },},{id: "projects-microcrop",
+          title: 'MicroCrop',
+          description: "A venture exploring technology-enabled climate risk and parametric agricultural insurance for smallholder farmers.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/microcrop/";
+            },},{id: "projects-nimba",
+          title: 'Nimba',
+          description: "A venture building weather stations and the environmental data infrastructure behind them.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/nimba/";
+            },},{id: "projects-people-markets",
+          title: 'People Markets',
+          description: "A venture exploring how public figures, trends and real-world developments can be represented through data-driven markets.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/people-markets/";
+            },},{id: "projects-techcurrent",
+          title: 'TechCurrent',
+          description: "A technology media platform covering AI, hardware, software, business, startups and crypto.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/techcurrent/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%74%69%6D%62%77%61%6D%6F%73%65%73%38%33@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/Antismart", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/moses-timbwa-115286241", "_blank");
+        },
+      },{
+        id: 'social-x',
+        title: 'X',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://twitter.com/antismart_", "_blank");
+        },
+      },{
+        id: 'social-rss',
+        title: 'RSS Feed',
+        section: 'Socials',
+        handler: () => {
+          window.open("/feed.xml", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
