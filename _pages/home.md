@@ -2,7 +2,7 @@
 layout: about
 title: Home
 permalink: /
-subtitle: Software Engineer, Founder &amp; Co-founder &middot; Nairobi, Kenya
+subtitle: Software Engineer &amp; Founder &middot; Nairobi, Kenya
 
 # News and publications are not used on this site. Flip `announcements.enabled`
 # to true and add files to a `_news/` folder if you ever want a news feed here.
@@ -42,10 +42,10 @@ social: false
   <p class="hero-statement">I build software, explore emerging technologies, and turn ideas into products.</p>
 
   <div class="hero-body" markdown="1">
-I'm a software engineer and founder based in Nairobi, Kenya. I co-founded
-<a href="{{ '/projects/microcrop/' | relative_url }}">MicroCrop</a> and
-<a href="{{ '/projects/people-markets/' | relative_url }}">People Markets</a> and
-<a href="{{ '/projects/techcurrent/' | relative_url }}">TechCurrent</a>, and founded
+I'm a software engineer and founder based in Nairobi, Kenya. I've built
+<a href="{{ '/projects/microcrop/' | relative_url }}">MicroCrop</a>,
+<a href="{{ '/projects/people-markets/' | relative_url }}">People Markets</a>,
+<a href="{{ '/projects/techcurrent/' | relative_url }}">TechCurrent</a> and
 <a href="{{ '/projects/nimba/' | relative_url }}">Nimba</a>. My work sits at
 the intersection of software engineering, entrepreneurship, and emerging technology. I enjoy taking
 ideas from early exploration to working products, experimenting with new technologies, and building
@@ -78,38 +78,39 @@ solutions to meaningful problems.
   </p>
   {% endif %}
 
-  <!-- Current focus. Edit these three lines as things change; this is deliberately
-       a statement of what I am working on, not a claim about availability. -->
+  <!-- What I have built. Edit as things change; this is a statement of the work,
+       not a claim about availability. -->
+  <p class="eyebrow" style="margin-bottom: 0.4rem;">What I've built</p>
   <dl class="currently">
-    <dt>Co-founder</dt>
+    <dt>MicroCrop</dt>
     <dd>
-      <a href="{{ '/projects/microcrop/' | relative_url }}">MicroCrop</a> &mdash; technology-enabled climate risk and
-      parametric agricultural insurance. Founders Forge Cohort 1, Founder School, and selected into the
-      BimaLab Insurtech Accelerator 2026&ndash;2027 cohort, powered by ZEP-RE.
+      <a href="{{ '/projects/microcrop/' | relative_url }}">Technology-enabled climate risk and
+      parametric agricultural insurance.</a> Founders Forge Cohort 1, Founder School, and selected
+      into the BimaLab Insurtech Accelerator 2026&ndash;2027 cohort, powered by ZEP-RE.
       <a href="https://www.microcrop.app/">microcrop.app</a>
     </dd>
-    <dt>Co-founder</dt>
+    <dt>People Markets</dt>
     <dd>
-      <a href="{{ '/projects/people-markets/' | relative_url }}">People Markets</a> &mdash; public figures, trends and
-      real-world developments as data-driven markets. In beta on practice credits.
+      <a href="{{ '/projects/people-markets/' | relative_url }}">Public figures, trends and real-world developments as
+      data-driven markets.</a> In beta on practice credits.
       <a href="https://peoplemarkets.xyz/">peoplemarkets.xyz</a>
     </dd>
-    <dt>Co-founder</dt>
+    <dt>TechCurrent</dt>
     <dd>
-      <a href="{{ '/projects/techcurrent/' | relative_url }}">TechCurrent</a> &mdash; a technology media platform
-      covering AI, hardware, software, business, startups and crypto.
+      <a href="{{ '/projects/techcurrent/' | relative_url }}">A technology media platform covering AI, hardware,
+      software, business, startups and crypto.</a>
       <a href="https://www.techcurrent.tech">techcurrent.tech</a>
     </dd>
-    <dt>Founder</dt>
+    <dt>Nimba</dt>
     <dd>
-      <a href="{{ '/projects/nimba/' | relative_url }}">Nimba</a> &mdash; weather stations and the environmental data
-      infrastructure behind them.
+      <a href="{{ '/projects/nimba/' | relative_url }}">Weather stations and the environmental data infrastructure
+      behind them.</a>
       <a href="https://nimba-puce.vercel.app/">nimba-puce.vercel.app</a>
     </dd>
-    <dt>Exploring</dt>
+    <dt>Keyring</dt>
     <dd>
-      Policy-based authorization and verifiable signing in
-      <a href="{{ '/projects/keyring/' | relative_url }}">Keyring</a>.
+      <a href="{{ '/projects/keyring/' | relative_url }}">Policy-based authorization and verifiable signing on
+      NEAR.</a> A technical project rather than a venture.
     </dd>
   </dl>
 </div>

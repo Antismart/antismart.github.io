@@ -9,7 +9,6 @@ featured: true
 category: "Climate & environment"
 kind: Venture
 domain: Climate risk
-role: Co-founder
 stage: In development
 stack: [Climate data, Parametric models, Insurance product design]
 site: https://www.microcrop.app/
@@ -22,12 +21,12 @@ toc:
 
 <span class="eyebrow">Climate risk · Parametric insurance · Financial inclusion</span>
 
-MicroCrop is a venture I co-founded, exploring how technology, climate data and parametric models
-can widen access to financial protection for smallholder farmers.
+MicroCrop is a venture I built with Mary Wangui, exploring how technology, climate data and
+parametric models can widen access to financial protection for smallholder farmers.
 
 <table class="fact-table">
   <tr><th>Stage</th><td>Venture in development. The product is being built; nothing described here is operating commercially yet.</td></tr>
-  <tr><th>My role</th><td><strong>Co-founder</strong> — problem and product definition, technical architecture, and the venture’s engineering direction. Co-founded with Mary Wangui.</td></tr>
+  <tr><th>My work</th><td>Problem and product definition, technical architecture, and the venture’s engineering direction. Built with Mary Wangui.</td></tr>
   <tr>
     <th>Milestones</th>
     <td>
@@ -150,7 +149,7 @@ Choosing a trigger that is fair to a farmer and acceptable to a reinsurer is the
 has pushed me to spend much more time in the problem domain than I used to, and to be far more
 careful about the difference between what a system can compute and what it can justify.
 
-Co-founding it also changed how I work. A venture is not a repository with ambitions: there are
-decisions that are not mine alone, a market that does not care how elegant the architecture is, and
-a weekly obligation to be honest about what is actually true. I would not have learned that from
-building it by myself.
+Building it with someone else also changed how I work. A venture is not a repository with
+ambitions: there are decisions that are not mine alone, a market that does not care how elegant the
+architecture is, and a weekly obligation to be honest about what is actually true. I would not have
+learned that building it by myself.

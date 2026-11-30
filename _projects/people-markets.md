@@ -9,7 +9,6 @@ featured: true
 category: "Markets & financial technology"
 kind: Venture
 domain: Social data &amp; markets
-role: Co-founder
 stage: Beta — practice credits only
 stack: [TypeScript, React, Node.js, PostgreSQL, Market data]
 site: https://peoplemarkets.xyz/
@@ -22,13 +21,13 @@ toc:
 
 <span class="eyebrow">Social data · Market simulation · In beta</span>
 
-People Markets is a venture I co-founded with Benaiah Wepundi, exploring a different approach to interactive markets, where
+People Markets is a venture I built with Benaiah Wepundi, exploring a different approach to interactive markets, where
 public figures, trends and real-world developments can be represented through data-driven market
 experiences.
 
 <table class="fact-table">
   <tr><th>Stage</th><td>Beta. The product runs on <strong>practice credits</strong> — paper trading — while we gather feedback and keep building.</td></tr>
-  <tr><th>My role</th><td><strong>Co-founder</strong> — product direction, front end, backend services, data integration. Co-founded with Benaiah Wepundi.</td></tr>
+  <tr><th>My work</th><td>Product direction, front end, backend services, data integration. Built with Benaiah Wepundi.</td></tr>
   <tr><th>Focus</th><td>Public-figure markets, data-driven pricing concepts, product iteration with real users.</td></tr>
   <tr><th>Site</th><td><a href="https://peoplemarkets.xyz/">peoplemarkets.xyz</a></td></tr>
 </table>

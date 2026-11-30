@@ -15,10 +15,10 @@ overlap, where a technical decision and a product decision turn out to be the sa
 
 Online I go by **Antismart**, and **Onchain Chef** on X. Same person, same work.
 
-Right now that means three ventures: I co-founded
+Right now that means four ventures I have built:
 [MicroCrop]({{ '/projects/microcrop/' | relative_url }}) with Mary Wangui,
-[People Markets]({{ '/projects/people-markets/' | relative_url }}) with Benaiah Wepundi and
-[TechCurrent]({{ '/projects/techcurrent/' | relative_url }}) with Kelly Kabui, and founded
+[People Markets]({{ '/projects/people-markets/' | relative_url }}) with Benaiah Wepundi,
+[TechCurrent]({{ '/projects/techcurrent/' | relative_url }}) with Kelly Kabui, and
 [Nimba]({{ '/projects/nimba/' | relative_url }}).
 
 ## How I got into engineering
@@ -83,10 +83,11 @@ from people actually using it. [TechCurrent]({{ '/projects/techcurrent/' | relat
 odd one out and the one that has taught me the most about standards: a technology media platform,
 where the product is both the coverage and the system it is published through.
 
-Co-founding has been its own education. A venture is not a repository with ambitions: there are
-decisions that are not mine to make alone, a market that is indifferent to how elegant the
-architecture is, and a standing obligation to be honest with a co-founder about what is actually
-true this week. It is slower than working alone and considerably better.
+Building these with other people has been its own education. A venture is not a repository with
+ambitions: there are decisions that are not mine to make alone, a market that is indifferent to how
+elegant the architecture is, and a standing obligation to be honest with the people you build
+alongside about what is actually true this week. It is slower than working alone and considerably
+better.
 
 I am still early in all of this. I would rather say that plainly than pretend otherwise. The things
 that are externally verifiable &mdash; hackathon placements, accelerator cohorts &mdash; are on the

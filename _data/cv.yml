@@ -12,17 +12,17 @@
 
 cv:
   name: Moses Timbwa
-  label: Software Engineer, Founder & Co-founder
+  label: Software Engineer & Founder
   email: timbwamoses83@gmail.com
   location: Nairobi, Kenya
   website: https://antismart.github.io
   summary: >
     Software engineer and founder based in Nairobi, Kenya, working across climate technology,
-    environmental data infrastructure, markets and decentralized systems. Co-founder of MicroCrop
+    environmental data infrastructure, markets and decentralized systems. Ventures built: MicroCrop
     (climate risk and parametric agricultural insurance; Founders Forge Cohort 1, Founder School,
     and the BimaLab Insurtech Accelerator 2026-2027 cohort), People Markets (social-data market
-    simulation, in beta) and TechCurrent (a live technology media platform), and founder of Nimba
-    (weather and environmental data infrastructure). Professional
+    simulation, in beta), TechCurrent (a live technology media platform) and Nimba (weather and
+    environmental data infrastructure). Professional
     experience spans web and mobile engineering and open source contribution, alongside a security
     project exploring policy-based authorization and verifiable signing. Comfortable taking an idea
     from problem definition through architecture to a working product, and equally comfortable
@@ -68,6 +68,11 @@ cv:
     Experience:
       # Founding roles first. These are companies, not side projects, so they live in
       # Experience rather than under Projects.
+      #
+      # NOTE: `position` keeps "Co-founder" / "Founder" here on purpose, even though the
+      # website now frames this work as "ventures I have built". A CV is scanned for
+      # titles and an entry without one reads as a gap. Change these if you would rather
+      # the CV matched the site word for word.
       - company: MicroCrop
         position: Co-founder
         location: Nairobi, Kenya
@@ -245,9 +250,9 @@ cv:
           MicroCrop won 1st Place (Fresh Code) and 2nd Place (WeatherXM track) with my team at
           PL_Genesis: Modular Worlds, Protocol Labs' global Summer 2025 hackathon.
       - bullet: >
-          MicroCrop, which I co-founded, took part in Founders Forge Cohort 1 (Protocol Labs) and
-          Founder School, and was selected into the BimaLab Insurtech Accelerator 2026–2027 cohort,
-          powered by ZEP-RE.
+          MicroCrop, which I built with Mary Wangui, took part in Founders Forge Cohort 1 (Protocol
+          Labs) and Founder School, and was selected into the BimaLab Insurtech Accelerator
+          2026–2027 cohort, powered by ZEP-RE.
       - bullet: >
           People Markets shipped to public beta, running on practice credits while the product iterates
           on user feedback.

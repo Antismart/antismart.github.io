@@ -9,7 +9,6 @@ featured: true
 kind: Venture
 domain: Media &amp; publishing
 category: "Media & publishing"
-role: Co-founder
 stage: Live
 stack: [Next.js, TypeScript, Publishing platform, Ad serving, SEO]
 site: https://www.techcurrent.tech
@@ -22,13 +21,13 @@ toc:
 
 <span class="eyebrow">Technology media platform &middot; Six desks &middot; Live</span>
 
-TechCurrent is a technology media platform I co-founded with Kelly Kabui &mdash; the publication
-and the system it runs on. Its line is _tech news at the speed of now_: breaking news, technical
+TechCurrent is a technology media platform I built with Kelly Kabui &mdash; the publication and
+the system it runs on. Its line is _tech news at the speed of now_: breaking news, technical
 explanation and analysis, global from day one.
 
 <table class="fact-table">
   <tr><th>Stage</th><td>Live at <a href="https://www.techcurrent.tech">techcurrent.tech</a>.</td></tr>
-  <tr><th>My role</th><td><strong>Co-founder</strong> &mdash; the platform itself: publishing, performance, distribution and ad serving. Co-founded with Kelly Kabui.</td></tr>
+  <tr><th>My work</th><td>The platform itself: publishing, performance, distribution and ad serving. Built with Kelly Kabui.</td></tr>
   <tr><th>Coverage</th><td>Six desks: AI, hardware, software, business and policy, startups and African tech, crypto and onchain infrastructure.</td></tr>
   <tr><th>Model</th><td>Advertiser-supported, with a stated separation between the editorial desk and the business side.</td></tr>
   <tr><th>Built with</th><td>Next.js and TypeScript, with the publishing, ad-serving and distribution layers in-house.</td></tr>

@@ -9,7 +9,6 @@ featured: true
 category: "Security & decentralized systems"
 kind: Technical project
 domain: Security &amp; infrastructure
-role: Author
 stage: Technical project — NEAR testnet
 stack: [NEAR, Rust, Smart contracts, MPC, TypeScript SDK, MCP]
 repo: https://github.com/Antismart/keyring
@@ -29,7 +28,7 @@ Flow, and is mostly client or private work.
 
 <table class="fact-table">
   <tr><th>Stage</th><td>Technical project. The signing lifecycle runs against <strong>NEAR testnet</strong> MPC — real signing, test network.</td></tr>
-  <tr><th>My role</th><td>Author — architecture, contract design, signing lifecycle, SDK and interface surface.</td></tr>
+  <tr><th>My work</th><td>Architecture, contract design, signing lifecycle, SDK and interface surface.</td></tr>
   <tr><th>Repository</th><td><a href="https://github.com/Antismart/keyring">github.com/Antismart/keyring</a></td></tr>
   <tr><th>Pieces</th><td>NEAR smart-contract policy engine · access control · MPC signing · domain-separated commitments · independent verification · typed SDK and MCP interface.</td></tr>
 </table>

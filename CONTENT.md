@@ -23,7 +23,6 @@ featured: true # also show it on the home page
 category: "Climate & environment" # must match one in _pages/projects.md
 kind: Venture # or "Technical project"; shown above the card meta
 domain: Short label # shown on the home page card
-role: Founder # shown on the projects page card
 stage: Prototype # shown on the projects page card
 stack: [Thing, Other thing] # first five render as chips
 site: https://example.com # optional; adds a "Visit site" link on the card

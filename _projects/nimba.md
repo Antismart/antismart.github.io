@@ -9,7 +9,6 @@ featured: true
 category: "Climate & environment"
 kind: Venture
 domain: Environmental intelligence
-role: Founder
 stage: Prototype — hardware in development
 stack: [Embedded sensing, Data infrastructure, APIs, Hardware design]
 site: https://nimba-puce.vercel.app/
@@ -22,13 +21,13 @@ toc:
 
 <span class="eyebrow">Weather stations · Sensors · Environmental data infrastructure</span>
 
-Nimba is a venture I founded, building environmental monitoring and weather intelligence
+Nimba is a venture I built on my own, covering environmental monitoring and weather intelligence
 infrastructure — the instruments, the data path behind them, and the services that make
 the readings useful to somebody else's model.
 
 <table class="fact-table">
   <tr><th>Stage</th><td>Engineering prototype. The first planned commercial product is <strong>Nimba One</strong>, based on the <strong>MC-WS01</strong> engineering model. It is not shipping and has no field-validated performance record.</td></tr>
-  <tr><th>My role</th><td><strong>Founder</strong> — product architecture, engineering direction, and the software side of the stack.</td></tr>
+  <tr><th>My work</th><td>Product architecture, engineering direction, and the software side of the stack.</td></tr>
   <tr><th>Focus</th><td>Weather station engineering, sensor integration, modular soil monitoring, data infrastructure.</td></tr>
   <tr><th>Measures</th><td>Temperature, humidity, rainfall, wind, and soil parameters via a modular probe.</td></tr>
   <tr><th>Site</th><td><a href="https://nimba-puce.vercel.app/">nimba-puce.vercel.app</a></td></tr>
@@ -81,7 +80,7 @@ hands-on work goes.
 matters is a programmatic one that a risk model, an agronomy tool or someone else's dashboard can
 consume.
 
-## My role
+## My work
 
 Product architecture and the software: deciding where the boundary between device, cloud and API
 sits, what a station is responsible for versus what the backend reconciles, and how data is modelled

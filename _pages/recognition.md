@@ -5,12 +5,12 @@ permalink: /recognition/
 # Kept out of the top nav to leave room for Consulting; linked from the home page,
 # About and the MicroCrop project page, which is where it is relevant.
 nav: false
-description: Hackathon results and founder-program milestones connected to my work as a software engineer and co-founder.
+description: Hackathon results and founder-program milestones from the ventures I have built.
 ---
 
-A selection of hackathon results and founder-program milestones connected to my work as a software
-engineer and co-founder. Team placements are listed as team placements, and a venture's acceptance
-into a programme is listed as the venture's, not as a personal award.
+A selection of hackathon results and founder-program milestones from the ventures I have built.
+Team placements are listed as team placements, and a venture's acceptance into a programme is
+listed as the venture's, not as a personal award.
 
 {% assign items = site.data.recognition.items | sort: "order" %}
 <ol class="recognition-list">
