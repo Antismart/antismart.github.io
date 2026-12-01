@@ -1,7 +1,7 @@
 {% comment %}
   LOCAL OVERRIDE of _includes/metadata.liquid from al_folio_core.
 
-  Diverges from the gem in five places, each marked "LOCAL:" below:
+  Diverges from the gem in six places, each marked "LOCAL:" below:
     1. Descriptions are stripped of trailing newlines. `site.description` is a YAML
        folded scalar, so it ends in "\n"; injected raw into JSON-LD that is an
        unescaped control character and the whole structured-data block fails to parse.
@@ -13,19 +13,25 @@
     5. Schema.org: a real Person on the home page (jobTitle, address, sameAs) and
        BlogPosting with datePublished / dateModified on posts. Every string goes
        through `jsonify` so the JSON is valid whatever the content contains.
+    6. The search-engine verification tags key off the ID itself rather than the
+       gem's separate `enable_*_verification` flags. Upstream needs two settings in
+       agreement; forgetting the flag emits nothing and the console reports the site
+       as unverified with no clue why. Pasting the ID into `_config.yml` is enough.
 
   After upgrading al_folio_core:
     bundle exec al-folio upgrade overrides diff _includes/metadata.liquid
     bundle exec al-folio upgrade overrides accept _includes/metadata.liquid
 {% endcomment %}
 
-{% if site.enable_google_verification or site.enable_bing_verification %}
+{% assign has_google_verification = site.google_site_verification | default: '' | strip %}
+{% assign has_bing_verification = site.bing_site_verification | default: '' | strip %}
+{% if has_google_verification != '' or has_bing_verification != '' %}
   <!-- Website verification -->
-  {% if site.enable_google_verification %}
-    <meta name="google-site-verification" content="{{ site.google_site_verification }}">
+  {% if has_google_verification != '' %}
+    <meta name="google-site-verification" content="{{ has_google_verification }}">
   {% endif %}
-  {% if site.enable_bing_verification %}
-    <meta name="msvalidate.01" content="{{ site.bing_site_verification }}">
+  {% if has_bing_verification != '' %}
+    <meta name="msvalidate.01" content="{{ has_bing_verification }}">
   {% endif %}
   <!--
     Avoid warning on Google Chrome Error with Permissions-Policy header:

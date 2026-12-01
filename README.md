@@ -225,40 +225,70 @@ LANG=en_US.UTF-8 bundle exec jekyll build && python3 -c "import re,json,glob,sys
 
 ### Off-page checklist
 
-Everything above is done in this repo. These are the parts that are not, kept here so they do not
-get lost. Staying on `antismart.github.io` is a deliberate choice; `url` and `baseurl` are already
-set for it, so no code change is needed unless that changes.
+Everything above is done in this repo. What follows is not, and cannot be: it lives in accounts
+only you can sign into. It is ordered by what moves the needle, so working top-down is the right
+order. Staying on `antismart.github.io` is a deliberate choice; `url` and `baseurl` are already set
+for it, so no code change is needed unless that changes.
 
-**Backlinks from properties you control.** The site's structured data asserts GitHub, LinkedIn and
-X as `sameAs`. That is a one-way claim until those profiles link back — the pair is what lets a
-search engine treat them as one person. As of the last check none of these pointed here:
+#### 1. Search Console and Bing (about 10 minutes, do this first)
 
-- [ ] GitHub profile → website field (it is empty; this is the quickest and one of the strongest)
-- [ ] LinkedIn profile → website / featured link
-- [ ] X profile → website field
-- [ ] techcurrent.tech → author or about-page link (the most valuable of the five: a real content
-      domain with topical overlap)
+Nothing else can be measured until a search engine is reporting on the site.
+
+1. [Google Search Console](https://search.google.com/search-console) → **Add property** → the
+   **URL prefix** box (not Domain — that needs DNS you do not control on `github.io`) →
+   `https://antismart.github.io/`
+2. Choose **HTML tag** as the verification method and copy only the `content="..."` value.
+3. Paste it into `google_site_verification` in `_config.yml`, then build and deploy
+   (`bin/deploy`, or the manual `gh-pages` route under [Deploying](#deploying)). One line is the
+   whole change — the tag then renders in the `<head>` of all 27 pages.
+4. Back in Search Console, click **Verify**.
+5. **Sitemaps** → submit `sitemap.xml`. It is already live and lists 26 URLs.
+6. Repeat at [Bing Webmaster Tools](https://www.bing.com/webmasters) using
+   `bing_site_verification`. Bing can also import the verified Google property, which is faster.
+
+Keep both IDs in `_config.yml` afterwards: removing a verification tag un-verifies the property at
+the next recheck. Indexing takes days to weeks — there is no way to make it instant.
+
+#### 2. Link back from the profiles the site claims
+
+The JSON-LD on the home page asserts GitHub, LinkedIn and X as `sameAs`. That is a one-way claim
+until each profile links back; the matching pair is what lets a search engine treat all four as one
+person, and it is the difference between ranking for "Moses Timbwa" and being invisible behind the
+name. As of the last check, none of them pointed here.
+
+- [ ] **GitHub** → Profile → Edit profile → **Website**: `https://antismart.github.io`. The
+      quickest and strongest single link available, on a domain search engines crawl constantly.
+      The field is empty. (The local `gh` token lacks the `user` scope, so this one cannot be
+      scripted — it is a UI edit.) While there, the **bio** reads "software engineer " and
+      `twitter_username` is unset; both are worth filling.
+- [ ] **LinkedIn** → website / featured link
+- [ ] **X** → profile website field
+
+#### 3. Link from the ventures
+
+A link from a real content domain is worth more than a profile field, and these are the only such
+domains you control.
+
+- [ ] **techcurrent.tech** → author byline or about page. The most valuable of the four: a live
+      publication with topical overlap.
 - [ ] microcrop.app, peoplemarkets.xyz and the Nimba site → team or about links
 
-**Search engines.**
+#### 4. Pre-warm the social caches
 
-- [ ] Verify the property in [Google Search Console](https://search.google.com/search-console) and
-      submit `https://antismart.github.io/sitemap.xml`
-- [ ] Same in [Bing Webmaster Tools](https://www.bing.com/webmasters)
-- [ ] If you verify by meta tag, put the token in `google_site_verification` / `bing_site_verification`
-      in `_config.yml` and flip `enable_google_verification` / `enable_bing_verification` to `true`
+Paste a page URL into the [X Card Validator](https://cards-dev.twitter.com/validator) and the
+[LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/). Both need you signed in, and
+both cache on first fetch — so doing this before you share means the first share renders the card
+instead of a bare link. Worth doing for `/`, `/consulting/` and each project page.
 
-A new site normally takes a few weeks to index. Nothing here is instant.
+#### 5. Publish
 
-**Social previews.** Paste a page URL into the [X Card Validator](https://cards-dev.twitter.com/validator)
-and the [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/). Both need you signed
-in, and both pre-warm the cache so a first share renders correctly.
+The long-term lever, and the only one without a ceiling. The posts in `_posts/` are outlines; one
+finished piece on a topic people actually search does more for discovery than items 1–4 combined.
+The consulting page is the one most likely to earn search traffic with intent behind it.
 
-**Analytics** is off. `_config.yml` supports Google, Cronitor, Pirsch, Openpanel, Cloudflare and
-Simple Analytics; add an ID to switch one on.
-
-**Publishing** is the long-term lever. The posts in `_posts/` are outlines; a finished piece on a
-searchable topic does more for discovery than any of the above.
+**Analytics** is off, and is not SEO — Search Console reports what search engines see, which is the
+part that matters here. If you want traffic numbers too, `_config.yml` supports Google, Cronitor,
+Pirsch, Openpanel, Cloudflare and Simple Analytics; add an ID to switch one on.
 
 Two things worth knowing. `site.description` must stay a **single-line** value in `_config.yml`: a
 folded `>` block keeps a trailing newline, and that used to land inside the JSON-LD string and
