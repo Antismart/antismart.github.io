@@ -165,6 +165,8 @@ enable_simple_analytics: false # Simple Analytics identifies a site by its domai
 # Bing:   Webmaster Tools -> Add site -> HTML Meta Tag, or import the Google property.
 #         https://www.bing.com/webmasters
 google_site_verification: "Pcj_g1JJsI2qzMea0hTDQUNB7Dd531Tkj6_whi4VmHc" # the content value of Google's HTML tag
+# Intentionally unset: Bing is set up by importing the verified Google property, which needs
+# no meta tag. Only fill this in if you add the site to Bing by hand instead.
 bing_site_verification: # e.g. "A1B2C3...": the content value of Bing's msvalidate.01 tag
 
 # -----------------------------------------------------------------------------

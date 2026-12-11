@@ -243,11 +243,17 @@ Nothing else can be measured until a search engine is reporting on the site.
    whole change — the tag then renders in the `<head>` of all 27 pages.
 4. Back in Search Console, click **Verify**.
 5. **Sitemaps** → submit `sitemap.xml`. It is already live and lists 26 URLs.
-6. Repeat at [Bing Webmaster Tools](https://www.bing.com/webmasters) using
-   `bing_site_verification`. Bing can also import the verified Google property, which is faster.
+6. For [Bing Webmaster Tools](https://www.bing.com/webmasters), **import the verified Google
+   property** rather than adding the site by hand: sign in, choose the Google Search Console import,
+   authorise read access and pick `https://antismart.github.io/`. It arrives already verified and
+   brings the sitemap with it. This is the route chosen for this site, which is why
+   `bing_site_verification` in `_config.yml` is **deliberately empty** — the import needs no meta
+   tag, so an unset value there is not an oversight. It depends on the Google property existing
+   first, so finish steps 1–5 before trying it. The manual route stays available: add the site by
+   hand, pick **HTML Meta Tag**, and put the `content` value in `bing_site_verification`.
 
-Keep both IDs in `_config.yml` afterwards: removing a verification tag un-verifies the property at
-the next recheck. Indexing takes days to weeks — there is no way to make it instant.
+Keep Google's ID in `_config.yml` afterwards: removing a verification tag un-verifies the property
+at the next recheck. Indexing takes days to weeks — there is no way to make it instant.
 
 #### 2. Link back from the profiles the site claims
 
