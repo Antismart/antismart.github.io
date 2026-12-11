@@ -105,7 +105,7 @@ solutions to meaningful problems.
     <dd>
       <a href="{{ '/projects/nimba/' | relative_url }}">Weather stations and the environmental data infrastructure
       behind them.</a>
-      <a href="https://nimba-puce.vercel.app/">nimba-puce.vercel.app</a>
+      <a href="https://www.nimba.earth/">nimba.earth</a>
     </dd>
     <dt>Keyring</dt>
     <dd>

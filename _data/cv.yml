@@ -97,7 +97,7 @@ cv:
         summary: >
           Venture building weather stations and the environmental data infrastructure behind them.
           Engineering-prototype stage; first planned product Nimba One, based on the MC-WS01
-          engineering model. nimba-puce.vercel.app
+          engineering model. nimba.earth
         highlights:
           - Product architecture, engineering direction and the software side of the stack.
           - Temperature, humidity, rainfall, wind, and modular soil monitoring.

@@ -11,7 +11,7 @@ kind: Venture
 domain: Environmental intelligence
 stage: Prototype — hardware in development
 stack: [Embedded sensing, Data infrastructure, APIs, Hardware design]
-site: https://nimba-puce.vercel.app/
+site: https://www.nimba.earth/
 logo: assets/img/logos/nimba-mark.webp
 toc:
   sidebar: left
@@ -30,7 +30,7 @@ the readings useful to somebody else's model.
   <tr><th>My work</th><td>Product architecture, engineering direction, and the software side of the stack.</td></tr>
   <tr><th>Focus</th><td>Weather station engineering, sensor integration, modular soil monitoring, data infrastructure.</td></tr>
   <tr><th>Measures</th><td>Temperature, humidity, rainfall, wind, and soil parameters via a modular probe.</td></tr>
-  <tr><th>Site</th><td><a href="https://nimba-puce.vercel.app/">nimba-puce.vercel.app</a></td></tr>
+  <tr><th>Site</th><td><a href="https://www.nimba.earth/">nimba.earth</a></td></tr>
 </table>
 
 <div class="note-box" markdown="1">
