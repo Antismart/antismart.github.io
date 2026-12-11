@@ -452,10 +452,15 @@ enable_publication_thumbnails: true
 # Jekyll Link Attributes
 # -----------------------------------------------------------------------------
 
-# These are the defaults
+# Diverges from the al-folio default, which is "external nofollow noopener".
+# nofollow tells search engines to pass no credit through the link. That is the
+# right default for links to strangers, but every outbound link here goes to a
+# venture, an accelerator or a source worth vouching for -- and this site is the
+# one place that vouches for them. noopener is the attribute that matters for
+# security and is kept. Add hosts to `exclude` to leave specific links alone.
 external_links:
   enabled: true
-  rel: external nofollow noopener
+  rel: external noopener
   target: _blank
   exclude:
 
